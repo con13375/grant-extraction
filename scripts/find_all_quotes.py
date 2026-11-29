@@ -5,7 +5,7 @@ gold, doc = sys.argv[1], sys.argv[2]
 
 for rec in json.load(open(gold)):
     q = (rec.get("evidence") or {}).get("quote")
-    print(q[:30])
+    print(q, len(q))
     if not q:
         continue
     r = subprocess.run(

@@ -10,7 +10,10 @@
     "comparator": "<=",
     "value": null,
     "unit": null,
-    "computation": { "anchor": "entry_into_force", "offset": "10 business days" },
+    "computation": {
+      "anchor": "entry_into_force",
+      "offset": "10 business days"
+    },
     "applicability": "max 10 business days from entry into force of the resolution; entry into force = day after DOGV publication (DOGV 10.11.2026 → 2026-11-11), so deadline ≈ 2026-11-25 (business-day count to be computed)",
     "jurisdiction": "ES-VC",
     "effective_from": "2026-11-11",
@@ -19,7 +22,7 @@
     "evidence": {
       "document_id": "941264",
       "section": "page 3",
-      "quote": "VERIFY: 'El plazo de presentación de la documentación justificativa será de un máximo de diez días hábiles a partir de la entrada en vigor de esta resolución.'",
+      "quote": "El plazo de presentación de la documentación justificativa será de un máximo de diez días hábiles a partir de la\nentrada en vigor de esta resolución.",
       "span_start": 10415,
       "span_end": 10564
     },
@@ -34,7 +37,9 @@
     "type": "document",
     "subject": "submitted_documents",
     "comparator": "contains",
-    "value": ["certificado_interventor_salarios_brutos_personal_docente"],
+    "value": [
+      "certificado_interventor_salarios_brutos_personal_docente"
+    ],
     "unit": null,
     "applicability": "justification documentation, §Cuarto.1.a",
     "jurisdiction": "ES-VC",
@@ -44,7 +49,7 @@
     "evidence": {
       "document_id": "941264",
       "section": "page 2",
-      "quote": "VERIFY: 'Certificado del interventor de la corporación referentes a los salarios brutos devengados por el personal docente de los centros en el periodo subvencionable.'",
+      "quote": "Certificado del interventor de la corporación referentes a los salarios brutos devengados por el personal docente\nde los centros en el periodo subvencionable.",
       "span_start": 9059,
       "span_end": 9217
     },
@@ -59,7 +64,9 @@
     "type": "document",
     "subject": "submitted_documents",
     "comparator": "contains",
-    "value": ["tablas_mensuales_y_tabla_anual_anexos_I_II"],
+    "value": [
+      "tablas_mensuales_y_tabla_anual_anexos_I_II"
+    ],
     "unit": null,
     "applicability": "justification documentation, §Cuarto.1.f; downloadable at ceice.gva.es URL",
     "jurisdiction": "ES-VC",
@@ -69,7 +76,7 @@
     "evidence": {
       "document_id": "941264",
       "section": "page 3",
-      "quote": "VERIFY: 'Tablas mensuales y tabla anual que aparecen en el anexo I y II de la presente resolución y que se podrá descargar en: https://ceice.gva.es/es/web/ensenanzas-regimen-especial/cac/base-reguladora-convocatoria-any-actual-pla-control.'",
+      "quote": "Tablas mensuales y tabla anual que aparecen en el anexo I y II de la presente resolución y que se podrá descargar\nen: https://ceice.gva.es/es/web/ensenanzas-regimen-especial/cac/base-reguladora-convocatoria-any-actual-pla-control",
       "span_start": 9798,
       "span_end": 10027
     },
@@ -94,7 +101,7 @@
     "evidence": {
       "document_id": "941264",
       "section": "page 3",
-      "quote": "VERIFY: 'En los casos previstos en el artículo 37 de la Ley general de subvenciones, la entidad beneficiaria deberá reintegrar la totalidad o una parte de la cantidad percibida más los correspondientes intereses de demora.'",
+      "quote": "En los casos previstos en el artículo 37 de la Ley general de subvenciones, la entidad beneficiaria deberá\nreintegrar la totalidad o una parte de la cantidad percibida más los correspondientes intereses de demora.",
       "span_start": 12803,
       "span_end": 13016
     },
@@ -119,8 +126,8 @@
     "evidence": {
       "document_id": "941264",
       "section": "page 3",
-      "quote": "VERIFY: '...no podrá realizarse el pago de la subvención en tanto la entidad beneficiaria no se halle al corriente en el cumplimiento de sus obligaciones tributarias y frente a la Seguridad Social...'",
-      "span_start": 11597,
+      "quote": "no podrá realizarse el pago de la subvención en tanto la entidad beneficiaria no se halle al corriente\nen el cumplimiento de sus obligaciones tributarias y frente a la Seguridad Social",
+      "span_start": 11543,
       "span_end": 11727
     },
     "notes": "Atomic record for condition (i) of §Quinto.2; conditions (ii) and (iii) are records 06 and 07. Non-overlapping spans are intentional."
@@ -144,7 +151,7 @@
     "evidence": {
       "document_id": "941264",
       "section": "page 3",
-      "quote": "VERIFY: '...no haya cumplido la obligación de rendición de las cuentas anuales ante la Sindicatura de Comptes conforme a la normativa aplicable...'",
+      "quote": "no haya cumplido la obligación de\nrendición de las cuentas anuales ante la Sindicatura de Comptes conforme a la normativa aplicable",
       "span_start": 11729,
       "span_end": 11860
     },
@@ -169,7 +176,7 @@
     "evidence": {
       "document_id": "941264",
       "section": "page 3",
-      "quote": "VERIFY: '...o tenga la condición de sujeto deudor mediante la resolución de procedencia de reintegro.'",
+      "quote": "tenga la condición de\nsujeto deudor mediante la resolución de procedencia de reintegro",
       "span_start": 11864,
       "span_end": 11950
     },
@@ -186,7 +193,11 @@
     "comparator": "<=",
     "value": null,
     "unit": "EUR",
-    "constraint": { "lhs": "sum_of_aid", "op": "<=", "rhs": "activity_cost" },
+    "constraint": {
+      "lhs": "sum_of_aid",
+      "op": "<=",
+      "rhs": "activity_cost"
+    },
     "applicability": "cumulative: sum of this subsidy plus any other subsidies, aid, income or resources for the same purpose, from any public or private entity, national, EU or international",
     "jurisdiction": "ES-VC",
     "effective_from": "2026-11-11",
@@ -195,7 +206,7 @@
     "evidence": {
       "document_id": "941264",
       "section": "page 3",
-      "quote": "VERIFY: '...esta subvención será compatible con otras subvenciones, ayudas, ingresos o recursos para la misma finalidad... siempre que la suma de estas no supere el coste de la actividad subvencionada.'",
+      "quote": "esta subvención será compatible con otras\nsubvenciones, ayudas, ingresos o recursos para la misma finalidad, procedentes de cualquier administración o ente público\no privado, nacional, de la Unión Europea o de organismos internacionales, siempre que la suma de estas no supere el coste\nde la actividad subvencionada.",
       "span_start": 13849,
       "span_end": 14165
     },
@@ -220,7 +231,7 @@
     "evidence": {
       "document_id": "941264",
       "section": "page 3",
-      "quote": "VERIFY: 'Las entidades beneficiarias, en su condición de personas jurídicas y administraciones públicas, están obligadas a relacionarse electrónicamente con la Administración...'",
+      "quote": "Las entidades beneficiarias, en su condición de personas jurídicas y administraciones públicas, están obligadas a\nrelacionarse electrónicamente con la Administración.",
       "span_start": 10852,
       "span_end": 11018
     },
@@ -235,7 +246,11 @@
     "type": "membership",
     "subject": "beneficiary_type",
     "comparator": "in",
-    "value": ["ayuntamiento", "persona_juridica", "administracion_publica"],
+    "value": [
+      "ayuntamiento",
+      "persona_juridica",
+      "administracion_publica"
+    ],
     "unit": null,
     "applicability": "direct concession under art. 168.1.A LGH; beneficiary is the Ayuntamiento de Benicarló (a public administration)",
     "jurisdiction": "ES-VC",
@@ -245,9 +260,9 @@
     "evidence": {
       "document_id": "941264",
       "section": "page 1",
-      "quote": "VERIFY: 'conceder una subvención al Ayuntamiento de Benicarló por un importe máximo de ochocientos once mil setecientos setenta euros (811.770,00 €)' (from §Primero.1); if the exact slice differs, use the corresponding portion of §Primero.1 naming the Ayuntamiento de Benicarló as beneficiary.",
-      "span_start": null,
-      "span_end": null
+      "quote": "conceder una subvención al Ayuntamiento de Benicarló por un importe máximo de ochocientos once mil setecientos\nsetenta euros (811.770,00 €)",
+      "span_start": 5391,
+      "span_end": 5530
     },
     "notes": "Renamed applicant_type → beneficiary_type because this is a nominative/direct-concession subsidy: there is no open applicant pool. The old span (10852–10946) was a strict prefix of the electronic-relation sentence, which is the wrong anchor for beneficiary type. Re-anchor on §Primero.1. value is now the actual beneficiary class, not an inverted eligibility rule."
   },
@@ -281,7 +296,7 @@
     "evidence": {
       "document_id": "941264",
       "section": "page 2",
-      "quote": "VERIFY: 'Tampoco tendrán la consideración de gastos subvencionables los importes incluidos en las nóminas del personal docente correspondientes a locomoción, dietas, aportaciones a planes de pensiones, ayudas médico-sanitarias, ayuda sanitaria, productividad o productividad por objetivos, ayuda estudios, beneficios sociales u otros conceptos de carácter compensatorio...'",
+      "quote": "Tampoco tendrán la consideración de gastos subvencionables los importes incluidos en las nóminas del personal\ndocente correspondientes a locomoción, dietas, aportaciones a planes de pensiones, ayudas médico-sanitarias, ayuda\nsanitaria, productividad o productividad por objetivos, ayuda estudios, beneficios sociales u otros conceptos de carácter\ncompensatorio",
       "span_start": 8390,
       "span_end": 8750
     },

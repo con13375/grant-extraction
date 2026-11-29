@@ -6,10 +6,10 @@
   "document_url": null,
   "retrieved_at": "2026-11-11T10:30:00Z",
   "publication_date": "2026-11-10",
-  "effective_from": "2027-03-01",
-  "effective_to": "2027-07-19",
+  "effective_from": "2026-11-03",
+  "effective_to": null,
   "sha256": "eadb877306cd844ea334d3d728a91712c43718d6d3d96a5d5c9529d4de782717",
   "num_pages": 16,
   "licence": "Reutilización permitida (Ley 37/2007). Verificar términos en la fuente.",
-  "notes": null
+  "notes": "Signature 2026-11-02; DOGV extract 2026-11-03; effects assumed from DOGV publication."
 }

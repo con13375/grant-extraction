@@ -8,7 +8,7 @@
     "type": "numeric",
     "subject": "call.total_budget",
     "comparator": "equals",
-    "value": 125000.00,
+    "value": 125000.0,
     "unit": "EUR",
     "applicability": "total credit of the call; charged to application 23100.78005, project 26.3.14",
     "jurisdiction": "ES-CN",
@@ -18,7 +18,7 @@
     "evidence": {
       "document_id": "942439",
       "section": "p8 (orig), §2 Crédito presupuestario",
-      "quote": "El crédito de la presente convocatoria asciende a un importe total de CIENTO VEINTICINCO MIL EUROS (125.000,00.-€), que se imputará con cargo a la aplicación presupuestaria 23100.78005, correspondiente al proyecto 26.3.14.",
+      "quote": "El crédito de la presente convocatoria asciende a un importe total de  CIENTO \nVEINTICINCO  MIL  EUROS (125.000,00.-€), que  se  imputará  con  cargo  a  la \naplicación presupuestaria 23100.78005, correspondiente al proyecto 26.3.14.",
       "span_start": 18643,
       "span_end": 18876
     },
@@ -33,17 +33,19 @@
     "type": "numeric",
     "subject": "aid.amount_max_per_beneficiary",
     "comparator": "<=",
-    "value": 15000.00,
+    "value": 15000.0,
     "unit": "EUR",
     "applicability": "individual aid; may be raised to 25,000 € in exceptional extreme-need cases justified by municipal technical reports (see exceptions and record 942439-03)",
     "jurisdiction": "ES-CN",
     "effective_from": null,
     "effective_to": null,
-    "exceptions": ["extrema_necesidad_with_technical_justification_up_to_25000"],
+    "exceptions": [
+      "extrema_necesidad_with_technical_justification_up_to_25000"
+    ],
     "evidence": {
       "document_id": "942439",
       "section": "p8 (orig), §2.1",
-      "quote": "Las ayudas individuales a otorgar no podrán superar en ningún caso la cantidad de QUINCE MIL EUROS (15.000,00.- €)",
+      "quote": "Las  ayudas  individuales  a  otorgar  no  podrán  superar  en  ningún  caso  la \ncantidad de QUINCE MIL EUROS (15.000,00.- €)",
       "span_start": 18882,
       "span_end": 19008
     },
@@ -58,7 +60,7 @@
     "type": "numeric",
     "subject": "aid.amount_exceptional_max",
     "comparator": "<=",
-    "value": 25000.00,
+    "value": 25000.0,
     "unit": "EUR",
     "applicability": "only in exceptional extreme-need cases; requires municipal technical reports justifying the need, recorded in the file; final amount per beneficiary may not exceed 25,000 €",
     "jurisdiction": "ES-CN",
@@ -68,7 +70,7 @@
     "evidence": {
       "document_id": "942439",
       "section": "p8 (orig), §2.1 (second paragraph)",
-      "quote": "No obstante, en supuestos excepcionales de extrema necesidad, se podrá incrementar la citada cuantía en base a los informes técnicos municipales justificativos, con el objeto de poder atender y solucionar globalmente alguna de las deficiencias de la vivienda, sin que en ningún caso, el importe final de las ayudas a otorgar por persona beneficiaria supere la cantidad de VEINTICINCO MIL EUROS (25.000,00.-€).",
+      "quote": "No  obstante,  en  supuestos  excepcionales  de  extrema  necesidad,  se  podrá  \nincrementar la citada cuantía en base a los informes técnicos municipales justificativos,  \ncon el objeto de poder atender y solucionar globalmente alguna de las deficiencias de la  \nvivienda, sin que en ningún caso, el importe final de las ayudas a otorgar por persona  \nbeneficiaria  supere la cantidad  de VEINTICINCO MIL EUROS (25.000,00.-€).",
       "span_start": 19009,
       "span_end": 19437
     },
@@ -93,7 +95,7 @@
     "evidence": {
       "document_id": "942439",
       "section": "p8 (orig), §4.1.1.a",
-      "quote": "Deberán ser propietarios, copropietarios o usufructuarios de la vivienda en la que se van a realizar las obras de rehabilitación, por lo que parte de la ayuda podrá destinarse a regularizar estas situaciones; y debe constituir la residencia habitual y permanente del destinatario de la ayuda.",
+      "quote": "Deberán ser propietarios, copropietarios o usufructuarios de la vivienda en la  \nque se van a realizar las obras de rehabilitación, por lo que parte de la ayuda podrá  \ndestinarse  a regularizar  estas situaciones;  y debe constituir  la  residencia  habitual  y  \npermanente del destinatario de la ayuda.",
       "span_start": 22159,
       "span_end": 22464
     },
@@ -118,7 +120,7 @@
     "evidence": {
       "document_id": "942439",
       "section": "p8 (orig), §4.1.1.b",
-      "quote": "Ninguno de los miembros de la unidad familiar podrá ser titular de otra vivienda.",
+      "quote": "Ninguno  de  los  miembros  de  la  unidad  familiar  podrá  ser  titular  de  otra \nvivienda.",
       "span_start": 22468,
       "span_end": 22562
     },
@@ -143,7 +145,7 @@
     "evidence": {
       "document_id": "942439",
       "section": "p8 (orig), §4.1.1.c",
-      "quote": "No podrán contar con recursos económicos suficientes para afrontar el gasto o cubrir la necesidad objeto de la ayuda solicitada, de acuerdo con la valoración técnica dictaminada por los informes técnicos del Ayuntamiento.",
+      "quote": "No podrán contar con recursos económicos suficientes para afrontar el gasto o  \ncubrir la necesidad objeto de la ayuda solicitada, de acuerdo con la valoración técnica  \ndictaminada por los informes técnicos del Ayuntamiento.",
       "span_start": 22566,
       "span_end": 22791
     },
@@ -168,7 +170,7 @@
     "evidence": {
       "document_id": "942439",
       "section": "p8 (orig), §4.1.1.d",
-      "quote": "Situación de necesidad e idoneidad para prestación del destinatario definitivo de la ayuda, valorada por informes técnicos del Ayuntamiento",
+      "quote": "Situación de necesidad e idoneidad para prestación del destinatario definitivo  \nde la ayuda, valorada por informes técnicos del Ayuntamiento",
       "span_start": 22795,
       "span_end": 22936
     },
@@ -190,9 +192,18 @@
       "op": "<=",
       "rhs": "household_size_band_multiplier * SMI",
       "bands": [
-        { "household": "persona_sola", "multiplier": 1.0 },
-        { "household": "hasta_tres_personas", "multiplier": 1.5 },
-        { "household": "mas_de_tres_personas", "multiplier": 2.5 }
+        {
+          "household": "persona_sola",
+          "multiplier": 1.0
+        },
+        {
+          "household": "hasta_tres_personas",
+          "multiplier": 1.5
+        },
+        {
+          "household": "mas_de_tres_personas",
+          "multiplier": 2.5
+        }
       ]
     },
     "applicability": "monthly economic resources of applicant; per-capita family income computed as sum of all household members' income minus monthly mortgage/rent expenses, capped at 65% of SMI",
@@ -203,7 +214,7 @@
     "evidence": {
       "document_id": "942439",
       "section": "p9 (orig), §4.1.2",
-      "quote": "Las ayudas económicas podrán ser solicitadas por los vecinos y vecinas cuyos recursos económicos mensuales no superen los siguientes umbrales económicos:",
+      "quote": "Las ayudas económicas podrán ser solicitadas por los vecinos y vecinas cuyos \nrecursos económicos mensuales no superen los siguientes umbrales económicos:",
       "span_start": 24289,
       "span_end": 24443
     },
@@ -228,7 +239,7 @@
     "evidence": {
       "document_id": "942439",
       "section": "p8 (orig), §4.1.1.e",
-      "quote": "Los solicitantes deberán estar empadronados en el municipio de Tacoronte, con seis meses de antelación a la fecha de la publicación de esta convocatoria en el Boletín Oficial de la Provincia.",
+      "quote": "Los solicitantes deberán estar empadronados en el municipio de Tacoronte, con  \nseis meses de antelación a la fecha de la publicación de esta convocatoria en el Boletín  \nOficial de la Provincia.",
       "span_start": 22940,
       "span_end": 23135
     },
@@ -249,12 +260,14 @@
     "jurisdiction": "ES-CN",
     "effective_from": null,
     "effective_to": null,
-    "exceptions": ["excepted_for_social_character_of_subsidy"],
+    "exceptions": [
+      "excepted_for_social_character_of_subsidy"
+    ],
     "evidence": {
       "document_id": "942439",
       "section": "p8-9 (orig), §4.1.1.f",
-      "quote": "Deberán cumplir con los requisitos establecidos en el artículo 13 de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, aunque se exceptúa, por la naturaleza de la subvención, de un marcado carácter social, en el que para la concesión se tienen en cuenta criterios socioeconómicos, el de encontrarse al corriente en el cumplimiento de las obligaciones tributarias y con la Seguridad Social, impuestas por las disposiciones vigentes y no tener deudas tributarias vencidas pendientes de pago con el Ayuntamiento de Tacoronte.",
-      "span_start": 23139,
+      "quote": "naturaleza de la subvención, de un marcado carácter social, en el que para la concesión  \nse  tienen  en  cuenta  criterios  socioeconómicos,  el  de  encontrarse  al  corriente  en el \ncumplimiento de las obligaciones tributarias y con  la Seguridad Social, impuestas por  \nlas disposiciones vigentes y no tener deudas tributarias vencidas pendientes de pago con \nel Ayuntamiento de Tacoronte.",
+      "span_start": 23552,
       "span_end": 23946
     },
     "notes": "An exception-to-the-general-rule structure. Important semantic point for rule extraction: the art.13 requirements apply *except* the tax/SS and municipal-debt conditions. A naive extractor will invert this and require tax/SS currentness. Good test case."
@@ -280,7 +293,7 @@
     "evidence": {
       "document_id": "942439",
       "section": "p9 (orig), §4.1.4",
-      "quote": "En ningún caso podrán ser destinatarios finales de las ayudas de este Programa de Rehabilitación de Vivienda 2024, aquellos que hayan sido beneficiarios de ayudas con cargo a programas de ejercicios anteriores, salvo supuestos excepcionales en que técnicamente se justifique por el Ayuntamiento que el beneficiario sigue sin disponer de recursos económicos suficientes, que se trate de obras distintas a otras ya subvencionadas y que la finalidad de dichas obras a subvencionar sea la consecución de las condiciones mínimas de habitabilidad de la vivienda.",
+      "quote": "En ningún caso podrán ser destinatarios finales de las ayudas de este Programa de  \nRehabilitación de Vivienda 2024, aquellos que hayan sido beneficiarios de ayudas con  \ncargo  a  programas  de  ejercicios  anteriores,  salvo  supuestos  excepcionales  en  que  \ntécnicamente se justifique por el Ayuntamiento que el beneficiario sigue sin disponer de  \nrecursos  económicos  suficientes,  que  se  trate  de  obras  distintas  a  otras  ya  \nsubvencionadas y que la finalidad de dichas obras a subvencionar sea la consecución de  \nlas condiciones mínimas de habitabilidad de la vivienda.",
       "span_start": 25214,
       "span_end": 25803
     },
@@ -310,7 +323,7 @@
     "evidence": {
       "document_id": "942439",
       "section": "p10 (orig), §6.1",
-      "quote": "El plazo de presentación de solicitudes será de quince días hábiles, que comenzará el día siguiente a la publicación del extracto de la convocatoria de la Base de Datos Nacional de Subvenciones en el Boletín Oficial de la Provincia. Las solicitudes presentadas fuera de plazo, no será admitidas.",
+      "quote": "El plazo de presentación de solicitudes será de quince días hábiles, que comenzará  \nel día siguiente a la publicación del extracto de la convocatoria de la Base de \nDatos  Nacional  de  Subvenciones  en  el  Boletín  Oficial  de  la  Provincia.  Las  \nsolicitudes presentadas fuera de plazo, no será admitidas.",
       "span_start": 31089,
       "span_end": 31400
     },
@@ -373,7 +386,7 @@
     "evidence": {
       "document_id": "942439",
       "section": "p9 (orig), §5.3",
-      "quote": "La Comisión de Valoración a la que se refiere la base 6.2 B) 1, de la Ordenanza de las Bases Reguladoras de la Concesión de las Ayudas de Rehabilitación de Vivienda del Ayuntamiento de Tacoronte, estará integrada por los siguientes miembros:",
+      "quote": "La  Comisión  de  Valoración  a  la  que  se  refiere  la  base  6.2  B)  1,  de  la \nOrdenanza de las Bases Reguladoras de la Concesión de las Ayudas de Rehabilitación  \nde  Vivienda  del  Ayuntamiento  de  Tacoronte,  estará  integrada  por  los  siguientes  \nmiembros:",
       "span_start": 30386,
       "span_end": 30657
     },
@@ -398,7 +411,7 @@
     "evidence": {
       "document_id": "942439",
       "section": "p14 (orig), §8.2",
-      "quote": "Los interesados podrán entender desestimadas sus pretensiones por silencio administrativo, si transcurrido el plazo máximo señalado en el párrafo anterior, no se hubiera dictado y notificado resolución expresa.",
+      "quote": "Los interesados podrán entender desestimadas sus pretensiones por silencio  \nadministrativo, si transcurrido el plazo máximo señalado en el párrafo anterior, no se  \nhubiera dictado y notificado resolución expresa.",
       "span_start": 49779,
       "span_end": 49993
     },
@@ -423,7 +436,7 @@
     "evidence": {
       "document_id": "942439",
       "section": "p9 (orig), §5.1-5.2",
-      "quote": "La instrucción del procedimiento corresponde al Técnico Superior de los Servicios Económicos, D. Gerardo González Chinea a quien les corresponde las actuaciones contenidas en las Bases Reguladoras de la presente subvención, así como en la legislación que resulta de aplicación.",
+      "quote": "La instrucción del procedimiento  corresponde al Técnico Superior de los  \nServicios  Económicos,  D.  Gerardo  González  Chinea  a  quien  les  corresponde  las  \nactuaciones contenidas en las Bases Reguladoras de la presente subvención, así como en \nla legislación que resulta de aplicación.",
       "span_start": 28680,
       "span_end": 28973
     },
@@ -448,7 +461,7 @@
     "evidence": {
       "document_id": "942439",
       "section": "p8 (orig), §1.1-1.2",
-      "quote": "Las bases reguladoras de la concesión de estas ayudas, están contenidas en la Ordenanza de las bases reguladoras de la concesión de ayudas de rehabilitación de vivienda del Ayuntamiento de Tacoronte, publicada en el Boletín Oficial de la Provincia de Santa Cruz de Tenerife, nº42 de fecha 7 de abril de 2022.",
+      "quote": "Las bases reguladoras de la concesión de estas ayudas, están contenidas en la  \nOrdenanza de las bases reguladoras de la concesión de ayudas de rehabilitación de  \nvivienda del Ayuntamiento de Tacoronte, publicada en el Boletín Oficial de la Provincia \nde Santa Cruz de Tenerife, nº42 de fecha 7 de abril de 2022.",
       "span_start": 17957,
       "span_end": 18270
     },
