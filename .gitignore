@@ -5,6 +5,7 @@ data/raw/
 data/interim/
 *.egg-info/
 data/processed/
+runs/
 
 # HTCondor run artifacts
 scripts/*.log

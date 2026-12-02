@@ -1,0 +1,7 @@
+# probe.sub
+executable = /lhome/ific/d/dancon/grant-extraction/scripts/jobs/probe.sh
+output = /lhome/ific/d/dancon/grant-extraction/runs/probe.$(ClusterId).out
+error = /lhome/ific/d/dancon/grant-extraction/runs/probe.$(ClusterId).err
+log = /lhome/ific/d/dancon/grant-extraction/runs/probe.$(ClusterId).log
+request_GPUs = 1
+queue

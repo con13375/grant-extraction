@@ -1,0 +1,14 @@
+# scripts/jobs/smoke_test.sub
+executable = /lhome/ific/d/dancon/grant-extraction/scripts/jobs/run_smoke_test.sh
+output     = /lhome/ific/d/dancon/grant-extraction/runs/smoke_test.$(ClusterId).$(ProcId).out
+error      = /lhome/ific/d/dancon/grant-extraction/runs/smoke_test.$(ClusterId).$(ProcId).err
+log        = /lhome/ific/d/dancon/grant-extraction/runs/smoke_test.$(ClusterId).log
+
+request_GPUs = 1
+request_CPUs = 1
+request_memory = 32GB
+request_disk = 5GB
+requirements = (GPUs_DeviceName =?= "*A100*") || (GPUs_DeviceName =?= "*H100*")
+
+should_transfer_files = NO
+queue
