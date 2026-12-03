@@ -1,0 +1,21 @@
+## Schema examples (from a different document, for shape only)
+
+Example 1 — a document-type requirement:
+{EXAMPLE_DOCUMENT}
+
+Example 2 — a boolean-type requirement:
+{EXAMPLE_BOOLEAN}
+
+## Instructions
+- Emit exactly one JSON object with these fields: requirement_id, is_requirement, negative_reason, epistemic_status, type, subject, comparator, value, unit, applicability, jurisdiction, effective_from, effective_to, exceptions.
+- Output ONLY the JSON object. No prose, no markdown fences.
+- Every field must be present. Use null only for fields that genuinely have no value for this requirement (e.g. `comparator` for a boolean), and [] for `exceptions` when there are none.
+- The top-level output is always a JSON object, never null.
+- Omit the evidence field entirely for this task.
+- The two examples show two different requirement types. Extract the requirement in the passage below as one JSON object, using the type (document, boolean, numeric, date, membership) that matches the passage.
+
+## Document passage
+{passage}
+
+## JSON
+{

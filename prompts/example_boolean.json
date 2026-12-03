@@ -1,0 +1,25 @@
+  {
+    "requirement_id": "941269-11",
+    "is_requirement": true,
+    "negative_reason": null,
+    "epistemic_status": "known",
+    "task": "T1",
+    "type": "boolean",
+    "subject": "compatibility_with_other_aid",
+    "comparator": null,
+    "value": true,
+    "unit": null,
+    "applicability": "prize compatible with any other subsidy, aid or prize",
+    "jurisdiction": null,
+    "effective_from": "2026-11-03",
+    "effective_to": null,
+    "exceptions": [],
+    "evidence": {
+      "document_id": "941269",
+      "section": "page 2, Base 1.8",
+      "quote": "Aquest premi és compatible amb qualsevol altra subvenció, ajuda o premi.",
+      "span_start": 6523,
+      "span_end": 6595
+    },
+    "notes": "No cap relative to activity cost here (contrast 941264-08)."
+  }

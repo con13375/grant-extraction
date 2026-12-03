@@ -1,0 +1,39 @@
+{
+  "gold_file": "/lhome/ific/d/dancon/grant-extraction/data/gold/942439.json",
+  "prompt_version": "extract_v1.txt",
+  "pad": 200,
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "dtype": "torch.bfloat16",
+  "n_records": 13,
+  "n_parse_ok": 8,
+  "field_accuracy": {
+    "type": [
+      0,
+      13
+    ],
+    "subject": [
+      0,
+      13
+    ],
+    "comparator": [
+      2,
+      13
+    ],
+    "is_requirement": [
+      7,
+      13
+    ],
+    "epistemic_status": [
+      3,
+      13
+    ],
+    "value_loose": [
+      1,
+      13
+    ]
+  },
+  "total_input_tokens": 10574,
+  "total_generated_tokens": 1220,
+  "total_elapsed_seconds": 33.082473278045654
+}

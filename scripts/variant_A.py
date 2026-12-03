@@ -26,17 +26,30 @@ PROCESSED_DIR = Path("/lhome/ific/d/dancon/grant-extraction/data/processed")
 RUNS_DIR = Path("/lhome/ific/d/dancon/grant-extraction/runs")
 PROMPTS_DIR = Path("/lhome/ific/d/dancon/grant-extraction/prompts")
 
-PASSAGE_PAD = 100  # chars on each side of the evidence span
+PASSAGE_PAD = 0  # chars on each side of the evidence span
+
+PROMPT_EXAMPLES = {
+    "extract_v1.txt": {
+        "{EXAMPLE_JSON}": "example_document.json",
+    },
+    "extract_v2.txt": {
+        "{EXAMPLE_DOCUMENT}": "example_document.json",
+        "{EXAMPLE_BOOLEAN}": "example_boolean.json",
+    },
+}
 
 
-def load_prompt():
-    """Load the fixed prompt, example, and system message from prompts/."""
+def load_prompt(template_name: str):
     system = (PROMPTS_DIR / "system.txt").read_text(encoding="utf-8").strip()
-    example = (PROMPTS_DIR / "example_document.json").read_text(encoding="utf-8").strip()
-    template = (PROMPTS_DIR / "extract_v1.txt").read_text(encoding="utf-8")
-    # Template uses {EXAMPLE_JSON} and {passage}; substitute literally so the
-    # trailing '{' in the template isn't treated as a format field.
-    template = template.replace("{EXAMPLE_JSON}", example)
+    template = (PROMPTS_DIR / template_name).read_text(encoding="utf-8")
+    if template_name not in PROMPT_EXAMPLES:
+        raise ValueError(
+            f"no example mapping for {template_name!r}; "
+            f"add it to PROMPT_EXAMPLES"
+        )
+    for placeholder, fname in PROMPT_EXAMPLES[template_name].items():
+        content = (PROMPTS_DIR / fname).read_text(encoding="utf-8").strip()
+        template = template.replace(placeholder, content)
     return system, template
 
 
@@ -89,16 +102,21 @@ def score_record(pred, gold):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("gold", type=Path, help="a gold JSON file (list of records)")
-    ap.add_argument("--out", type=Path, default=RUNS_DIR / "variant_a")
+    ap.add_argument("--out", type=Path, default=None,
+                help="output dir (default: runs/variant_a/pad{pad})")
     ap.add_argument("--prompt-version", default="extract_v1.txt",
                     help="prompt file under prompts/ to use")
+    ap.add_argument("--pad", type=int, default=100, help="chars on each side of the evidence span")
     args = ap.parse_args()
 
+    prompt_version = args.prompt_version
+    if args.out is None:
+        prompt_stem = Path(prompt_version).stem  # "extract_v1"
+        args.out = RUNS_DIR / "variant_a" / prompt_stem / f"pad{args.pad}"
     out_dir = args.out
     out_dir.mkdir(parents=True, exist_ok=True)
 
-    system, user_template = load_prompt()
-    prompt_version = args.prompt_version
+    system, user_template = load_prompt(prompt_version)
 
     gold = json.loads(args.gold.read_text(encoding="utf-8"))
     if not gold:
@@ -124,7 +142,7 @@ def main():
         if not rec.get("is_requirement", True):
             print(f"[skip] {rid}: not a requirement")
             continue
-        passage = build_passage(doc, rec)
+        passage = build_passage(doc, rec, pad=args.pad)
         if passage is None:
             print(f"[skip] {rid}: no span")
             continue
@@ -177,6 +195,7 @@ def main():
     summary = {
         "gold_file": str(args.gold),
         "prompt_version": prompt_version,
+        "pad": args.pad,
         "model": "Qwen/Qwen2.5-7B-Instruct",
         "revision": REVISION,
         "dtype": str(dtype),
