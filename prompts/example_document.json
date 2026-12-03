@@ -1,0 +1,31 @@
+{
+  "requirement_id": "example-01",
+  "is_requirement": true,
+  "negative_reason": null,
+  "epistemic_status": "known",
+  "task": "T1",
+  "type": "document",
+  "subject": "submitted_documents",
+  "comparator": "contains",
+  "value": [
+    "dni",
+    "libro_de_familia",
+    "certificado_de_convivencia",
+    "autorizacion_visita_vivienda_anexo_I",
+    "documentacion_ingresos",
+    "documentacion_titularidad_vivienda",
+    "declaracion_responsable_no_otra_vivienda_anexo_III",
+    "declaracion_responsable_art13_anexo_III",
+    "declaracion_responsable_no_otras_ayudas_anexo_I",
+    "convenio_o_sentencia_divorcio_si_aplica",
+    "presupuesto_de_obras",
+    "modelo_alta_terceros"
+  ],
+  "unit": null,
+  "applicability": "required with the application form (Anexo I); presented at Registro General or via sede electrónica; income documentation varies by employment status (unemployed, pensioner, employed, self-employed, student, other income, disability, dependency, gender/domestic violence victim)",
+  "jurisdiction": "ES-CN",
+  "effective_from": null,
+  "effective_to": null,
+  "exceptions": [],
+  "notes": "The full list spans pages 10-11 with sub-items (income docs have 9 sub-variants). Quote anchors the introducer; value enumerates the categories. If you want the span to cover the full list, quote a longer anchor — but it likely crosses page boundaries and may not resolve cleanly. Consider splitting into 2-3 records (identity/household docs; income docs; title docs + declarations + budget + bank) for atomicity and to make scoring per-item meaningful."
+}

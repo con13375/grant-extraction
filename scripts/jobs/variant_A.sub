@@ -1,0 +1,15 @@
+# scripts/jobs/variant_A.sub
+executable = /lhome/ific/d/dancon/grant-extraction/scripts/jobs/variant_A.sh
+output     = /lhome/ific/d/dancon/grant-extraction/runs/variant_A.$(ClusterId).$(ProcId).out
+error      = /lhome/ific/d/dancon/grant-extraction/runs/variant_A.$(ClusterId).$(ProcId).err
+log        = /lhome/ific/d/dancon/grant-extraction/runs/variant_A.$(ClusterId).log
+
+request_GPUs = 1
+request_CPUs = 1
+request_memory = 32GB
+request_disk = 5GB
+request_gpus = 1
++UseNvidiaA100 = True
+
+should_transfer_files = NO
+queue
