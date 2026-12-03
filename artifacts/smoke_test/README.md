@@ -1,0 +1,1 @@
+Smoke test on 941264-02: Qwen 7B @ a09a354…, A100, bf16. 693 input tokens, 169 output, 7.2s. Valid JSON; type/subject/comparator correct; value a verbatim slug of the passage rather than the gold category ID; jurisdiction copied from the example. Loop closed: document → prompt → model → JSON → field-level comparison.

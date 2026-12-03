@@ -14,29 +14,42 @@ RUNS_DIR = "/lhome/ific/d/dancon/grant-extraction/runs"
 
 TARGET_RECORD = "941264-2"
 
-EXAMPLE_JSON = json.dumps({
-    "requirement_id": "894743-06",
+EXAMPLE_JSON = json.dumps(  {
+    "requirement_id": "942439-13",
     "is_requirement": True,
     "negative_reason": None,
     "epistemic_status": "known",
     "task": "T1",
-    "type": "numeric",
-    "subject": "cuantia_excelencia.min_grade_average",
-    "comparator": ">=",
-    "value": 8.0,
-    "unit": "points",
-    "applicability": "computed over specified prior studies depending on level and course; corrective coefficients 1.17/1.11/1.05 apply for certain areas as per Art.8.2",
-    "jurisdiction": "ES",
+    "type": "document",
+    "subject": "submitted_documents",
+    "comparator": "contains",
+    "value": [
+      "dni",
+      "libro_de_familia",
+      "certificado_de_convivencia",
+      "autorizacion_visita_vivienda_anexo_I",
+      "documentacion_ingresos",
+      "documentacion_titularidad_vivienda",
+      "declaracion_responsable_no_otra_vivienda_anexo_III",
+      "declaracion_responsable_art13_anexo_III",
+      "declaracion_responsable_no_otras_ayudas_anexo_I",
+      "convenio_o_sentencia_divorcio_si_aplica",
+      "presupuesto_de_obras",
+      "modelo_alta_terceros"
+    ],
+    "unit": None,
+    "applicability": "required with the application form (Anexo I); presented at Registro General or via sede electrónica; income documentation varies by employment status (unemployed, pensioner, employed, self-employed, student, other income, disability, dependency, gender/domestic violence victim)",
+    "jurisdiction": "ES-CN",
     "effective_from": None,
     "effective_to": None,
     "exceptions": [],
-    "notes": "Quote breaks immediately before the enumerated list (a)-(e). If you prefer the span to cover the full rule, extend quote to include the first list item, but then find() must resolve the enumeration. Current form captures the threshold."
+    "notes": "The full list spans pages 10-11 with sub-items (income docs have 9 sub-variants). Quote anchors the introducer; value enumerates the categories. If you want the span to cover the full list, quote a longer anchor — but it likely crosses page boundaries and may not resolve cleanly. Consider splitting into 2-3 records (identity/household docs; income docs; title docs + declarations + budget + bank) for atomicity and to make scoring per-item meaningful."
   }, indent=2, ensure_ascii=False)
 
 doc = json.load(open(PASSAGE_PATH))
 PASSAGE = doc["text"][9059:9217]
 
-USER_CONTENT = f"""Extract the single requirement described in the passage below, as one JSON object matching the schema example.
+USER_CONTENT = f"""Extract the single requirement described in the passage below, as one JSON object matching the schema example
 
 ## Schema example (from a different document, for shape only)
 {EXAMPLE_JSON}
@@ -44,14 +57,14 @@ USER_CONTENT = f"""Extract the single requirement described in the passage below
 ## Instructions
 - Emit exactly one JSON object with these fields: requirement_id, is_requirement, negative_reason, epistemic_status, type, subject, comparator, value, unit, applicability, jurisdiction, effective_from, effective_to, exceptions.
 - Output ONLY the JSON object. No prose, no markdown fences.
-- If a field does not apply, use null (or [] for exceptions).
+- Every field must be present. Use null only for fields that genuinely have no value for this requirement (e.g. `comparator` for a boolean), and [] for `exceptions` when there are none.
+- The top-level output is always a JSON object, never null.
 - Omit the evidence field entirely for this task.
+- This passage describes a document the applicant must submit. Expect `type: "document"`, `subject: "submitted_documents"`, `comparator: "contains"`.
 
 ## Document passage
 {PASSAGE}
-
-## JSON
-"""
+\n\n## JSON\n{{"""
 
 dtype = (
     torch.bfloat16
@@ -111,3 +124,9 @@ Path(RUNS_DIR).mkdir(parents=True, exist_ok=True)
 path = Path(RUNS_DIR) / f"smoke_test_{time.strftime('%Y%m%dT%H%M%S')}.json"
 path.write_text(json.dumps(result, ensure_ascii=False, indent=2))
 print(f"saved {path}")
+
+# NOTE: This prompt is inline for the smoke test only. It is the predecessor of
+# prompts/extract_v1.txt (which is the canonical prompt for variants A-D).
+# The smoke-test result at runs/smoke_test_<timestamp>.json records the exact
+# user_content that produced it. If the two ever diverge, the file version in
+# prompts/ is authoritative for the benchmark; this is a historical artifact.

@@ -8,7 +8,8 @@ request_GPUs = 1
 request_CPUs = 1
 request_memory = 32GB
 request_disk = 5GB
-requirements = (GPUs_DeviceName =?= "*A100*") || (GPUs_DeviceName =?= "*H100*")
+request_gpus = 1
++UseNvidiaA100 = True
 
 should_transfer_files = NO
 queue
