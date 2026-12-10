@@ -1,0 +1,12 @@
+{
+  "corpus_path": "data/corpus/corpus.jsonl",
+  "sha256": "c7edcb11edda160d5ba1baaa0845a684d597719d2a1e66d556dde95b782fccdf",
+  "n_chunks": 439,
+  "marker": "^(Artículo \\d+|Base \\d+|§\\w+|\\d+\\.\\d+\\.|\\d+\\.\\s|\\d+\\.\\-|[a-z]\\)\\s|[a-z]\\.\\s)",
+  "min_chars": 150,
+  "stop_doc": "941269",
+  "stop_at": 26142,
+  "sources": ["941264", "941269", "894743", "942439"],
+  "chunker_version": "chunk_corpus.py as of <commit-or-date>",
+  "notes": "Deduplicated: 941269 is truncated at 26142 (start of the Castilian half, page 10), so only the Valencian copy of the content is in the corpus. Marker is subsection-level: \\d+\\.\\d+\\. matches Base/Article subsection numbers (e.g. 4.3., 1.1.), and the \\s guards on the other alternatives prevent decimal numbers like 1.500 from being treated as list items."
+}

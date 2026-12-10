@@ -1,0 +1,54 @@
+id         status  chunk       retrieved_span  gold_span    delta                                                                                                                        
+---------  ------  ----------  --------------  -----------  -----------------------------------------------------------------------------------------------------------------------------
+894743-01  MISSED  894743-061  40175-41294     4145-4323    (same as A)                                                                                                                  
+894743-02  MISSED  894743-004  5286-5616       4329-4941    A->B: type:False->True,comparator:False->True,is_requirement:True->False,epistemic_status:True->False,value_loose:False->True
+894743-03  FOUND   894743-022  13903-15795     13906-14135  A->B: value_loose:False->True                                                                                                
+894743-04  MISSED  894743-016  11601-11816     16811-17128  A->B: is_requirement:True->False                                                                                             
+894743-05  MISSED  894743-049  33815-34275     18921-19138  A->B: type:True->False,epistemic_status:False->True,value_loose:True->False                                                  
+894743-06  MISSED  894743-097  62414-62936     21083-21329  A->B: value_loose:True->False                                                                                                
+894743-07  MISSED  894743-049  33815-34275     25071-25158  A->B: type:True->False,epistemic_status:False->True                                                                          
+894743-08  MISSED  894743-080  53483-54249     31414-31560  (same as A)                                                                                                                  
+894743-09  MISSED  894743-019  12798-13306     4145-4323    A->B: type:True->False,subject:True->False                                                                                   
+894743-10  FOUND   894743-003  4944-5286       4947-5283    (same as A)                                                                                                                  
+941264-01  FOUND   941264-013  10412-10565     10415-10564  (same as A)                                                                                                                  
+941264-02  MISSED  941264-011  9600-10029      9059-9217    (same as A)                                                                                                                  
+941264-03  FOUND   941264-011  9600-10029      9798-10027   A->B: comparator:False->True                                                                                                 
+941264-04  MISSED  941264-004  6277-6484       12803-13016  (same as A)                                                                                                                  
+941264-05  FOUND   941264-017  11403-12241     11543-11727  A->B: type:True->False,comparator:True->False                                                                                
+941264-06  FOUND   941264-017  11403-12241     11729-11860  A->B: type:True->False,comparator:True->False,epistemic_status:False->True                                                   
+941264-07  FOUND   941264-017  11403-12241     11864-11950  (same as A)                                                                                                                  
+941264-08  MISSED  941264-018  12241-12559     13849-14165  A->B: type:False->True,value_loose:False->True                                                                               
+941264-09  FOUND   941264-015  10849-11215     10852-11018  (same as A)                                                                                                                  
+941264-10  MISSED  941264-004  6277-6484       5391-5530    (same as A)                                                                                                                  
+941264-11  FOUND   941264-007  8092-8890       8390-8750    A->B: epistemic_status:False->True                                                                                           
+941269-01  FOUND   941269-003  5821-6111       5826-6069    (same as A)                                                                                                                  
+941269-02  FOUND   941269-011  9139-9481       9144-9431    (same as A)                                                                                                                  
+941269-03  FOUND   941269-012  9481-9827       9484-9732    (same as A)                                                                                                                  
+941269-04  MISSED  941269-010  8814-9139       9737-9825    A->B: type:False->True                                                                                                       
+941269-05  MISSED  941269-010  8814-9139       9830-10018   A->B: comparator:True->False                                                                                                 
+941269-06  FOUND   941269-009  8448-8814       8453-8812    (same as A)                                                                                                                  
+941269-07  MISSED  941269-008  8087-8448       6778-6863    A->B: value_loose:True->False                                                                                                
+941269-08  FOUND   941269-008  8087-8448       8092-8314    (same as A)                                                                                                                  
+941269-09  FOUND   941269-004  6111-6518       6289-6417    A->B: comparator:True->False                                                                                                 
+941269-10  FOUND   941269-004  6111-6518       6424-6516    A->B: type:True->False,comparator:True->False,value_loose:True->False                                                        
+941269-11  FOUND   941269-005  6518-6866       6523-6595    (same as A)                                                                                                                  
+942439-01  FOUND   942439-012  18617-18877     18643-18876  (same as A)                                                                                                                  
+942439-02  FOUND   942439-013  18877-19709     18882-19008  (same as A)                                                                                                                  
+942439-03  FOUND   942439-013  18877-19709     19009-19437  A->B: value_loose:True->False                                                                                                
+942439-04  FOUND   942439-017  22156-22563     22159-22464  A->B: type:False->True,comparator:False->True,epistemic_status:False->True,value_loose:False->True                           
+942439-05  FOUND   942439-017  22156-22563     22468-22562  A->B: value_loose:False->True                                                                                                
+942439-06  FOUND   942439-018  22563-22937     22566-22791  (same as A)                                                                                                                  
+942439-07  FOUND   942439-018  22563-22937     22795-22936  A->B: type:False->True,comparator:False->True                                                                                
+942439-08  MISSED  942439-053  49994-54125     24289-24443  (same as A)                                                                                                                  
+942439-09  FOUND   942439-019  22937-23136     22940-23135  (same as A)                                                                                                                  
+942439-10  MISSED  942439-039  34871-35838     23552-23946  A->B: type:True->False,comparator:True->False,value_loose:True->False                                                        
+942439-11  FOUND   942439-023  25211-25968     25214-25803  A->B: epistemic_status:True->False                                                                                           
+942439-12  FOUND   942439-031  31006-32383     31089-31400  A->B: type:True->False,value_loose:True->False                                                                               
+942439-13  MISSED  942439-033  32912-33132     32130-32207  (same as A)                                                                                                                  
+
+records: 45   FOUND: 27   MISSED: 18   other: 0
+
+of the 18 MISSED, 11 had a B-vs-A score change
+of the 27 FOUND,  13 had a B-vs-A score change
+(the 'FOUND and worse' cases are the model doing worse on the right chunk;
+ the 'MISSED' cases are retrieval returning the wrong chunk.)

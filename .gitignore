@@ -4,6 +4,7 @@ __pycache__/
 data/raw/
 data/interim/
 *.egg-info/
+data/corpus/corpus.jsonl
 data/processed/
 runs/
 
