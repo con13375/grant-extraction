@@ -1,0 +1,21 @@
+{
+  "prompt_version": "extract_v2.txt",
+  "system": "You are a precise extraction engine. Output only valid JSON.",
+  "test_doc": "942439",
+  "n_train": 32,
+  "n_test": 13,
+  "train_docs": [
+    "894743",
+    "941264",
+    "941269"
+  ],
+  "test_docs": [
+    "942439"
+  ],
+  "completion_fields_dropped": [
+    "evidence",
+    "notes",
+    "task"
+  ],
+  "passage_pad": 0
+}

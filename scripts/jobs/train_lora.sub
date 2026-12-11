@@ -1,0 +1,13 @@
+executable = /lhome/ific/d/dancon/grant-extraction/scripts/jobs/train_lora.sh
+output     = /lhome/ific/d/dancon/grant-extraction/runs/variant_c/train.$(ClusterId).$(ProcId).out
+error      = /lhome/ific/d/dancon/grant-extraction/runs/variant_c/train.$(ClusterId).$(ProcId).err
+log        = /lhome/ific/d/dancon/grant-extraction/runs/variant_c/train.$(ClusterId).log
+
+request_GPUs = 1
+request_CPUs = 1
+request_memory = 48GB
+request_disk = 10GB
+
++UseNvidiaA100 = True
+should_transfer_files = NO
+queue
