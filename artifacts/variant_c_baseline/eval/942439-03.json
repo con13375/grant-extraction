@@ -1,0 +1,55 @@
+{
+  "requirement_id": "942439-03",
+  "passage": "No  obstante,  en  supuestos  excepcionales  de  extrema  necesidad,  se  podrá  \nincrementar la citada cuantía en base a los informes técnicos municipales justificativos,  \ncon el objeto de poder atender y solucionar globalmente alguna de las deficiencias de la  \nvivienda, sin que en ningún caso, el importe final de las ayudas a otorgar por persona  \nbeneficiaria  supere la cantidad  de VEINTICINCO MIL EUROS (25.000,00.-€).",
+  "raw_output": "{\n  \"requirement_id\": \"extreme_necessity_exception\",\n  \"is_requirement\": true,\n  \"negative_reason\": null,\n  \"epistemic_status\": \"known\",\n  \"type\": \"numeric\",\n  \"subject\": \"maximum_amount_per_beneficiary\",\n  \"comparator\": \"<\",\n  \"value\": 25000,\n  \"unit\": \"€\",\n  \"applicability\": \"in exceptional cases of extreme need, the amount can be increased based on municipal technical reports to address overall deficiencies in the housing, but the final amount of aids granted per beneficiary cannot exceed 25,000 euros\",\n  \"jurisdiction\": null,\n  \"effective_from\": null,\n  \"effective_to\": null,\n  \"exceptions\": []\n}",
+  "parse_ok": true,
+  "pred": {
+    "requirement_id": "extreme_necessity_exception",
+    "is_requirement": true,
+    "negative_reason": null,
+    "epistemic_status": "known",
+    "type": "numeric",
+    "subject": "maximum_amount_per_beneficiary",
+    "comparator": "<",
+    "value": 25000,
+    "unit": "€",
+    "applicability": "in exceptional cases of extreme need, the amount can be increased based on municipal technical reports to address overall deficiencies in the housing, but the final amount of aids granted per beneficiary cannot exceed 25,000 euros",
+    "jurisdiction": null,
+    "effective_from": null,
+    "effective_to": null,
+    "exceptions": []
+  },
+  "gold": {
+    "requirement_id": "942439-03",
+    "is_requirement": true,
+    "negative_reason": null,
+    "epistemic_status": "known",
+    "task": "T1",
+    "type": "numeric",
+    "subject": "aid.amount_exceptional_max",
+    "comparator": "<=",
+    "value": 25000.0,
+    "unit": "EUR",
+    "applicability": "only in exceptional extreme-need cases; requires municipal technical reports justifying the need, recorded in the file; final amount per beneficiary may not exceed 25,000 €",
+    "jurisdiction": "ES-CN",
+    "effective_from": null,
+    "effective_to": null,
+    "exceptions": [],
+    "evidence": {
+      "document_id": "942439",
+      "section": "p8 (orig), §2.1 (second paragraph)",
+      "quote": "No  obstante,  en  supuestos  excepcionales  de  extrema  necesidad,  se  podrá  \nincrementar la citada cuantía en base a los informes técnicos municipales justificativos,  \ncon el objeto de poder atender y solucionar globalmente alguna de las deficiencias de la  \nvivienda, sin que en ningún caso, el importe final de las ayudas a otorgar por persona  \nbeneficiaria  supere la cantidad  de VEINTICINCO MIL EUROS (25.000,00.-€).",
+      "span_start": 19009,
+      "span_end": 19437
+    },
+    "notes": "Paired with 942439-02: the normal cap is 15,000, the exceptional cap is 25,000. Together they give the rule engine a two-tier constraint."
+  },
+  "scores": {
+    "type": true,
+    "subject": false,
+    "comparator": false,
+    "is_requirement": true,
+    "epistemic_status": true,
+    "value_loose": true
+  }
+}

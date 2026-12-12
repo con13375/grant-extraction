@@ -1,0 +1,60 @@
+{
+  "requirement_id": "942439-12",
+  "passage": "El plazo de presentación de solicitudes será de quince días hábiles, que comenzará  \nel día siguiente a la publicación del extracto de la convocatoria de la Base de \nDatos  Nacional  de  Subvenciones  en  el  Boletín  Oficial  de  la  Provincia.  Las  \nsolicitudes presentadas fuera de plazo, no será admitidas.",
+  "raw_output": "{\n  \"requirement_id\": \"example-03\",\n  \"is_requirement\": true,\n  \"negative_reason\": null,\n  \"epistemic_status\": \"known\",\n  \"type\": \"date\",\n  \"subject\": \"submission_deadline\",\n  \"comparator\": \"equals\",\n  \"value\": \"15 business days from the day after the publication of the extract of the National Database of Grants in the Provincial Official Bulletin\",\n  \"unit\": null,\n  \"applicability\": \"The deadline starts on the day following the publication of the extract in the Provincial Official Bulletin. Applications submitted outside this period will not be accepted.\",\n  \"jurisdiction\": null,\n  \"effective_from\": null,\n  \"effective_to\": null,\n  \"exceptions\": []\n}",
+  "parse_ok": true,
+  "pred": {
+    "requirement_id": "example-03",
+    "is_requirement": true,
+    "negative_reason": null,
+    "epistemic_status": "known",
+    "type": "date",
+    "subject": "submission_deadline",
+    "comparator": "equals",
+    "value": "15 business days from the day after the publication of the extract of the National Database of Grants in the Provincial Official Bulletin",
+    "unit": null,
+    "applicability": "The deadline starts on the day following the publication of the extract in the Provincial Official Bulletin. Applications submitted outside this period will not be accepted.",
+    "jurisdiction": null,
+    "effective_from": null,
+    "effective_to": null,
+    "exceptions": []
+  },
+  "gold": {
+    "requirement_id": "942439-12",
+    "is_requirement": true,
+    "negative_reason": null,
+    "epistemic_status": "known",
+    "task": "T1",
+    "type": "date",
+    "subject": "application_window",
+    "comparator": "between",
+    "value": null,
+    "unit": null,
+    "computation": {
+      "anchor": "day_after_publication_of_BDNS_extract_in_BOP",
+      "offset": "15 business days",
+      "note": "start = day after publication; duration = 15 días hábiles; late applications not admitted"
+    },
+    "applicability": "applications outside the window are not admitted; both endpoints to be resolved once the BOP publication date is known",
+    "jurisdiction": "ES-CN",
+    "effective_from": null,
+    "effective_to": null,
+    "exceptions": [],
+    "evidence": {
+      "document_id": "942439",
+      "section": "p10 (orig), §6.1",
+      "quote": "El plazo de presentación de solicitudes será de quince días hábiles, que comenzará  \nel día siguiente a la publicación del extracto de la convocatoria de la Base de \nDatos  Nacional  de  Subvenciones  en  el  Boletín  Oficial  de  la  Provincia.  Las  \nsolicitudes presentadas fuera de plazo, no será admitidas.",
+      "span_start": 31089,
+      "span_end": 31400
+    },
+    "notes": "Relative deadline, same shape as 941264-01 and 941269-02. value=null because anchor date (BOP publication) is not in this document; epistemic_status=known because the rule is clear. Populate computation with the resolved dates once you have the BOP publication date from the manifest/BDNS record."
+  },
+  "scores": {
+    "type": true,
+    "subject": false,
+    "comparator": false,
+    "is_requirement": true,
+    "epistemic_status": true,
+    "value_loose": false
+  }
+}

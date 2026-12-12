@@ -1,0 +1,69 @@
+{
+  "requirement_id": "942439-13",
+  "passage": "A la instancia solicitando la ayuda se acompañarán los siguientes documentos:",
+  "raw_output": "{\n  \"requirement_id\": \"example-03\",\n  \"is_requirement\": true,\n  \"negative_reason\": null,\n  \"epistemic_status\": \"known\",\n  \"task\": \"T1\",\n  \"type\": \"document\",\n  \"subject\": \"submitted_documents\",\n  \"comparator\": \"contains\",\n  \"value\": [],\n  \"unit\": null,\n  \"applicability\": \"The list of documents required is not specified in the given text.\",\n  \"jurisdiction\": null,\n  \"effective_from\": null,\n  \"effective_to\": null,\n  \"exceptions\": []\n}",
+  "parse_ok": true,
+  "pred": {
+    "requirement_id": "example-03",
+    "is_requirement": true,
+    "negative_reason": null,
+    "epistemic_status": "known",
+    "task": "T1",
+    "type": "document",
+    "subject": "submitted_documents",
+    "comparator": "contains",
+    "value": [],
+    "unit": null,
+    "applicability": "The list of documents required is not specified in the given text.",
+    "jurisdiction": null,
+    "effective_from": null,
+    "effective_to": null,
+    "exceptions": []
+  },
+  "gold": {
+    "requirement_id": "942439-13",
+    "is_requirement": true,
+    "negative_reason": null,
+    "epistemic_status": "known",
+    "task": "T1",
+    "type": "document",
+    "subject": "submitted_documents",
+    "comparator": "contains",
+    "value": [
+      "dni",
+      "libro_de_familia",
+      "certificado_de_convivencia",
+      "autorizacion_visita_vivienda_anexo_I",
+      "documentacion_ingresos",
+      "documentacion_titularidad_vivienda",
+      "declaracion_responsable_no_otra_vivienda_anexo_III",
+      "declaracion_responsable_art13_anexo_III",
+      "declaracion_responsable_no_otras_ayudas_anexo_I",
+      "convenio_o_sentencia_divorcio_si_aplica",
+      "presupuesto_de_obras",
+      "modelo_alta_terceros"
+    ],
+    "unit": null,
+    "applicability": "required with the application form (Anexo I); presented at Registro General or via sede electrónica; income documentation varies by employment status (unemployed, pensioner, employed, self-employed, student, other income, disability, dependency, gender/domestic violence victim)",
+    "jurisdiction": "ES-CN",
+    "effective_from": null,
+    "effective_to": null,
+    "exceptions": [],
+    "evidence": {
+      "document_id": "942439",
+      "section": "p10-11 (orig), §6.1 document list",
+      "quote": "A la instancia solicitando la ayuda se acompañarán los siguientes documentos:",
+      "span_start": 32130,
+      "span_end": 32207
+    },
+    "notes": "The full list spans pages 10-11 with sub-items (income docs have 9 sub-variants). Quote anchors the introducer; value enumerates the categories. If you want the span to cover the full list, quote a longer anchor — but it likely crosses page boundaries and may not resolve cleanly. Consider splitting into 2-3 records (identity/household docs; income docs; title docs + declarations + budget + bank) for atomicity and to make scoring per-item meaningful."
+  },
+  "scores": {
+    "type": true,
+    "subject": true,
+    "comparator": true,
+    "is_requirement": true,
+    "epistemic_status": true,
+    "value_loose": false
+  }
+}

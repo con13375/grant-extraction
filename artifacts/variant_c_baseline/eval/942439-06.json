@@ -1,0 +1,55 @@
+{
+  "requirement_id": "942439-06",
+  "passage": "No podrán contar con recursos económicos suficientes para afrontar el gasto o  \ncubrir la necesidad objeto de la ayuda solicitada, de acuerdo con la valoración técnica  \ndictaminada por los informes técnicos del Ayuntamiento.",
+  "raw_output": "{\n  \"requirement_id\": \"example-03\",\n  \"is_requirement\": true,\n  \"negative_reason\": null,\n  \"epistemic_status\": \"known\",\n  \"type\": \"boolean\",\n  \"subject\": \"sufficient_economic_resources\",\n  \"comparator\": null,\n  \"value\": false,\n  \"unit\": null,\n  \"applicability\": \"cannot afford the cost or meet the need of the requested aid according to the technical assessment by the municipal reports\",\n  \"jurisdiction\": null,\n  \"effective_from\": null,\n  \"effective_to\": null,\n  \"exceptions\": []\n}",
+  "parse_ok": true,
+  "pred": {
+    "requirement_id": "example-03",
+    "is_requirement": true,
+    "negative_reason": null,
+    "epistemic_status": "known",
+    "type": "boolean",
+    "subject": "sufficient_economic_resources",
+    "comparator": null,
+    "value": false,
+    "unit": null,
+    "applicability": "cannot afford the cost or meet the need of the requested aid according to the technical assessment by the municipal reports",
+    "jurisdiction": null,
+    "effective_from": null,
+    "effective_to": null,
+    "exceptions": []
+  },
+  "gold": {
+    "requirement_id": "942439-06",
+    "is_requirement": true,
+    "negative_reason": null,
+    "epistemic_status": "ambiguous",
+    "task": "T1",
+    "type": "boolean",
+    "subject": "applicant.insufficient_economic_resources",
+    "comparator": null,
+    "value": true,
+    "unit": null,
+    "applicability": "no sufficient economic resources to meet the expense or cover the need; assessed by municipal technical reports (valoración técnica dictaminada por los informes técnicos del Ayuntamiento)",
+    "jurisdiction": "ES-CN",
+    "effective_from": null,
+    "effective_to": null,
+    "exceptions": [],
+    "evidence": {
+      "document_id": "942439",
+      "section": "p8 (orig), §4.1.1.c",
+      "quote": "No podrán contar con recursos económicos suficientes para afrontar el gasto o  \ncubrir la necesidad objeto de la ayuda solicitada, de acuerdo con la valoración técnica  \ndictaminada por los informes técnicos del Ayuntamiento.",
+      "span_start": 22566,
+      "span_end": 22791
+    },
+    "notes": "epistemic_status=ambiguous because the operative criterion ('insufficient resources') is delegated to municipal technical discretion, not to a text-stated threshold. The numeric thresholds in §4.1.2 are a separate record (942439-08). This is a good genuine ambiguous example — different from the procedural negatives. If your rubric prefers 'known' because the rule is stated, flip; but the applicant cannot determine satisfaction from the text alone, which is the §6 'cannot determine' case."
+  },
+  "scores": {
+    "type": true,
+    "subject": false,
+    "comparator": true,
+    "is_requirement": true,
+    "epistemic_status": false,
+    "value_loose": false
+  }
+}

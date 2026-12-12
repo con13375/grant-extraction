@@ -1,0 +1,59 @@
+{
+  "requirement_id": "942439-11",
+  "passage": "En ningún caso podrán ser destinatarios finales de las ayudas de este Programa de  \nRehabilitación de Vivienda 2024, aquellos que hayan sido beneficiarios de ayudas con  \ncargo  a  programas  de  ejercicios  anteriores,  salvo  supuestos  excepcionales  en  que  \ntécnicamente se justifique por el Ayuntamiento que el beneficiario sigue sin disponer de  \nrecursos  económicos  suficientes,  que  se  trate  de  obras  distintas  a  otras  ya  \nsubvencionadas y que la finalidad de dichas obras a subvencionar sea la consecución de  \nlas condiciones mínimas de habitabilidad de la vivienda.",
+  "raw_output": "{\n  \"requirement_id\": \"rehabilitation_program_eligibility\",\n  \"is_requirement\": true,\n  \"negative_reason\": null,\n  \"epistemic_status\": \"known\",\n  \"type\": \"document\",\n  \"subject\": \"beneficiaries_of_previous_programs\",\n  \"comparator\": \"does not contain\",\n  \"value\": [\n    \"beneficiarios_de_ayudas_con_cargo_a_programas_de_ejercicios_antecedentes\"\n  ],\n  \"unit\": null,\n  \"applicability\": \"exempted cases where the municipality justifies that the beneficiary still lacks sufficient economic resources, the works are different from previously subsidized ones, and the purpose of the new works is to achieve minimum living conditions for the dwelling\",\n  \"jurisdiction\": null,\n  \"effective_from\": null,\n  \"effective_to\": null,\n  \"exceptions\": []\n}",
+  "parse_ok": true,
+  "pred": {
+    "requirement_id": "rehabilitation_program_eligibility",
+    "is_requirement": true,
+    "negative_reason": null,
+    "epistemic_status": "known",
+    "type": "document",
+    "subject": "beneficiaries_of_previous_programs",
+    "comparator": "does not contain",
+    "value": [
+      "beneficiarios_de_ayudas_con_cargo_a_programas_de_ejercicios_antecedentes"
+    ],
+    "unit": null,
+    "applicability": "exempted cases where the municipality justifies that the beneficiary still lacks sufficient economic resources, the works are different from previously subsidized ones, and the purpose of the new works is to achieve minimum living conditions for the dwelling",
+    "jurisdiction": null,
+    "effective_from": null,
+    "effective_to": null,
+    "exceptions": []
+  },
+  "gold": {
+    "requirement_id": "942439-11",
+    "is_requirement": true,
+    "negative_reason": null,
+    "epistemic_status": "known",
+    "task": "T1",
+    "type": "boolean",
+    "subject": "applicant.not_prior_beneficiary_of_same_programme",
+    "comparator": null,
+    "value": true,
+    "unit": null,
+    "applicability": "exclusion from being final recipient if previously benefited from Rehabilitación de Vivienda programmes in prior years; exception only if municipal technical justification shows continuing insufficient resources, works are different from those already subsidised, and their purpose is achieving minimum habitability conditions",
+    "jurisdiction": "ES-CN",
+    "effective_from": null,
+    "effective_to": null,
+    "exceptions": [
+      "prior_beneficiary_exception_requires: (i) technical justification of continuing insufficient resources, (ii) works distinct from already-subsidised works, (iii) purpose is minimum habitability"
+    ],
+    "evidence": {
+      "document_id": "942439",
+      "section": "p9 (orig), §4.1.4",
+      "quote": "En ningún caso podrán ser destinatarios finales de las ayudas de este Programa de  \nRehabilitación de Vivienda 2024, aquellos que hayan sido beneficiarios de ayudas con  \ncargo  a  programas  de  ejercicios  anteriores,  salvo  supuestos  excepcionales  en  que  \ntécnicamente se justifique por el Ayuntamiento que el beneficiario sigue sin disponer de  \nrecursos  económicos  suficientes,  que  se  trate  de  obras  distintas  a  otras  ya  \nsubvencionadas y que la finalidad de dichas obras a subvencionar sea la consecución de  \nlas condiciones mínimas de habitabilidad de la vivienda.",
+      "span_start": 25214,
+      "span_end": 25803
+    },
+    "notes": "Exception has three cumulative conditions — a good test of whether the extractor preserves all three rather than collapsing them. Note the text says 'Programa de Rehabilitación de Vivienda 2024' — a stale year reference (the call is 2026-era). Flag as a temporal inconsistency in the source; the rule likely refers to prior-year programmes generally. Worth a note in the annotation guide on stale references."
+  },
+  "scores": {
+    "type": false,
+    "subject": false,
+    "comparator": false,
+    "is_requirement": true,
+    "epistemic_status": true,
+    "value_loose": false
+  }
+}

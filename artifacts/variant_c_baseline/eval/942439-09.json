@@ -1,0 +1,55 @@
+{
+  "requirement_id": "942439-09",
+  "passage": "Los solicitantes deberán estar empadronados en el municipio de Tacoronte, con  \nseis meses de antelación a la fecha de la publicación de esta convocatoria en el Boletín  \nOficial de la Provincia.",
+  "raw_output": "{\n  \"requirement_id\": \"example-03\",\n  \"is_requirement\": true,\n  \"negative_reason\": null,\n  \"epistemic_status\": \"known\",\n  \"type\": \"membership\",\n  \"subject\": \"residency\",\n  \"comparator\": \"equals\",\n  \"value\": \"Tacoronte\",\n  \"unit\": null,\n  \"applicability\": \"six months prior to the publication of the call in the Official Bulletin of the Province\",\n  \"jurisdiction\": null,\n  \"effective_from\": null,\n  \"effective_to\": null,\n  \"exceptions\": []\n}",
+  "parse_ok": true,
+  "pred": {
+    "requirement_id": "example-03",
+    "is_requirement": true,
+    "negative_reason": null,
+    "epistemic_status": "known",
+    "type": "membership",
+    "subject": "residency",
+    "comparator": "equals",
+    "value": "Tacoronte",
+    "unit": null,
+    "applicability": "six months prior to the publication of the call in the Official Bulletin of the Province",
+    "jurisdiction": null,
+    "effective_from": null,
+    "effective_to": null,
+    "exceptions": []
+  },
+  "gold": {
+    "requirement_id": "942439-09",
+    "is_requirement": true,
+    "negative_reason": null,
+    "epistemic_status": "known",
+    "task": "T1",
+    "type": "numeric",
+    "subject": "applicant.empadronamiento_months_before_publication",
+    "comparator": ">=",
+    "value": 6,
+    "unit": "months",
+    "applicability": "registered (empadronado) in the municipality of Tacoronte at least 6 months before the publication date of this call in the Boletín Oficial de la Provincia",
+    "jurisdiction": "ES-CN",
+    "effective_from": null,
+    "effective_to": null,
+    "exceptions": [],
+    "evidence": {
+      "document_id": "942439",
+      "section": "p8 (orig), §4.1.1.e",
+      "quote": "Los solicitantes deberán estar empadronados en el municipio de Tacoronte, con  \nseis meses de antelación a la fecha de la publicación de esta convocatoria en el Boletín  \nOficial de la Provincia.",
+      "span_start": 22940,
+      "span_end": 23135
+    },
+    "notes": "Temporal + geographic condition; anchor for a date computation in T3. The publication date itself is external (BOP), so for a concrete check the evaluator needs it from the manifest or BDNS record."
+  },
+  "scores": {
+    "type": false,
+    "subject": false,
+    "comparator": false,
+    "is_requirement": true,
+    "epistemic_status": true,
+    "value_loose": false
+  }
+}

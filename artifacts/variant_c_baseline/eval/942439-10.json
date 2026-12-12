@@ -1,0 +1,57 @@
+{
+  "requirement_id": "942439-10",
+  "passage": "naturaleza de la subvención, de un marcado carácter social, en el que para la concesión  \nse  tienen  en  cuenta  criterios  socioeconómicos,  el  de  encontrarse  al  corriente  en el \ncumplimiento de las obligaciones tributarias y con  la Seguridad Social, impuestas por  \nlas disposiciones vigentes y no tener deudas tributarias vencidas pendientes de pago con \nel Ayuntamiento de Tacoronte.",
+  "raw_output": "{\n  \"requirement_id\": \"941269-12\",\n  \"is_requirement\": true,\n  \"negative_reason\": null,\n  \"epistemic_status\": \"known\",\n  \"type\": \"boolean\",\n  \"subject\": \"subvencion_social\",\n  \"comparator\": null,\n  \"value\": true,\n  \"unit\": null,\n  \"applicability\": \"subvención de marcado carácter social, con criterios socioeconómicos, cumplimiento de obligaciones tributarias y con Seguridad Social, sin deudas tributarias vencidas con el Ayuntamiento de Tacoronte\",\n  \"jurisdiction\": null,\n  \"effective_from\": null,\n  \"effective_to\": null,\n  \"exceptions\": []\n}",
+  "parse_ok": true,
+  "pred": {
+    "requirement_id": "941269-12",
+    "is_requirement": true,
+    "negative_reason": null,
+    "epistemic_status": "known",
+    "type": "boolean",
+    "subject": "subvencion_social",
+    "comparator": null,
+    "value": true,
+    "unit": null,
+    "applicability": "subvención de marcado carácter social, con criterios socioeconómicos, cumplimiento de obligaciones tributarias y con Seguridad Social, sin deudas tributarias vencidas con el Ayuntamiento de Tacoronte",
+    "jurisdiction": null,
+    "effective_from": null,
+    "effective_to": null,
+    "exceptions": []
+  },
+  "gold": {
+    "requirement_id": "942439-10",
+    "is_requirement": true,
+    "negative_reason": null,
+    "epistemic_status": "known",
+    "task": "T1",
+    "type": "boolean",
+    "subject": "applicant.tax_and_ss_current_and_no_debt_with_ayuntamiento",
+    "comparator": null,
+    "value": true,
+    "unit": null,
+    "applicability": "generally required under art. 13 Ley 38/2003, but the tax/SS-current and no-vencid-debt-with-Tacoronte conditions are EXCEPTED for this subsidy because of its social character (criterios socioeconómicos)",
+    "jurisdiction": "ES-CN",
+    "effective_from": null,
+    "effective_to": null,
+    "exceptions": [
+      "excepted_for_social_character_of_subsidy"
+    ],
+    "evidence": {
+      "document_id": "942439",
+      "section": "p8-9 (orig), §4.1.1.f",
+      "quote": "naturaleza de la subvención, de un marcado carácter social, en el que para la concesión  \nse  tienen  en  cuenta  criterios  socioeconómicos,  el  de  encontrarse  al  corriente  en el \ncumplimiento de las obligaciones tributarias y con  la Seguridad Social, impuestas por  \nlas disposiciones vigentes y no tener deudas tributarias vencidas pendientes de pago con \nel Ayuntamiento de Tacoronte.",
+      "span_start": 23552,
+      "span_end": 23946
+    },
+    "notes": "An exception-to-the-general-rule structure. Important semantic point for rule extraction: the art.13 requirements apply *except* the tax/SS and municipal-debt conditions. A naive extractor will invert this and require tax/SS currentness. Good test case."
+  },
+  "scores": {
+    "type": true,
+    "subject": false,
+    "comparator": true,
+    "is_requirement": true,
+    "epistemic_status": true,
+    "value_loose": true
+  }
+}

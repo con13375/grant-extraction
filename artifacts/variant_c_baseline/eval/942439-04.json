@@ -1,0 +1,55 @@
+{
+  "requirement_id": "942439-04",
+  "passage": "Deberán ser propietarios, copropietarios o usufructuarios de la vivienda en la  \nque se van a realizar las obras de rehabilitación, por lo que parte de la ayuda podrá  \ndestinarse  a regularizar  estas situaciones;  y debe constituir  la  residencia  habitual  y  \npermanente del destinatario de la ayuda.",
+  "raw_output": "{\n  \"requirement_id\": \"example-03\",\n  \"is_requirement\": true,\n  \"negative_reason\": null,\n  \"epistemic_status\": \"known\",\n  \"type\": \"boolean\",\n  \"subject\": \"property_rights\",\n  \"comparator\": null,\n  \"value\": true,\n  \"unit\": null,\n  \"applicability\": \"must be owners, co-owners, or usufructuaries of the property where works will be carried out; must be the recipient's habitual and permanent residence\",\n  \"jurisdiction\": null,\n  \"effective_from\": null,\n  \"effective_to\": null,\n  \"exceptions\": []\n}",
+  "parse_ok": true,
+  "pred": {
+    "requirement_id": "example-03",
+    "is_requirement": true,
+    "negative_reason": null,
+    "epistemic_status": "known",
+    "type": "boolean",
+    "subject": "property_rights",
+    "comparator": null,
+    "value": true,
+    "unit": null,
+    "applicability": "must be owners, co-owners, or usufructuaries of the property where works will be carried out; must be the recipient's habitual and permanent residence",
+    "jurisdiction": null,
+    "effective_from": null,
+    "effective_to": null,
+    "exceptions": []
+  },
+  "gold": {
+    "requirement_id": "942439-04",
+    "is_requirement": true,
+    "negative_reason": null,
+    "epistemic_status": "known",
+    "task": "T1",
+    "type": "boolean",
+    "subject": "applicant.property_title_or_usufruct",
+    "comparator": null,
+    "value": true,
+    "unit": null,
+    "applicability": "applicant must be owner, co-owner or usufructuary of the dwelling where works will be done; part of the aid may go to regularising the title; property must be habitual and permanent residence of the beneficiary",
+    "jurisdiction": "ES-CN",
+    "effective_from": null,
+    "effective_to": null,
+    "exceptions": [],
+    "evidence": {
+      "document_id": "942439",
+      "section": "p8 (orig), §4.1.1.a",
+      "quote": "Deberán ser propietarios, copropietarios o usufructuarios de la vivienda en la  \nque se van a realizar las obras de rehabilitación, por lo que parte de la ayuda podrá  \ndestinarse  a regularizar  estas situaciones;  y debe constituir  la  residencia  habitual  y  \npermanente del destinatario de la ayuda.",
+      "span_start": 22159,
+      "span_end": 22464
+    },
+    "notes": "Two conditions bundled: title/usufruct AND habitual residence. §4.3.a restates the habitual-residence condition for the dwelling. If you want atomicity, split; otherwise this records the title condition and 942439-05 covers the residence aspect separately from the dwelling side."
+  },
+  "scores": {
+    "type": true,
+    "subject": false,
+    "comparator": true,
+    "is_requirement": true,
+    "epistemic_status": true,
+    "value_loose": true
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "requirement_id": "942439-02",
+  "passage": "Las  ayudas  individuales  a  otorgar  no  podrán  superar  en  ningún  caso  la \ncantidad de QUINCE MIL EUROS (15.000,00.- €)",
+  "raw_output": "{\n  \"requirement_id\": \"941269-12\",\n  \"is_requirement\": true,\n  \"negative_reason\": null,\n  \"epistemic_status\": \"known\",\n  \"type\": \"numeric\",\n  \"subject\": \"individual_aid_amount\",\n  \"comparator\": \"less than or equal to\",\n  \"value\": 15000,\n  \"unit\": \"€\",\n  \"applicability\": \"individual aid amount cannot exceed 15,000 euros\",\n  \"jurisdiction\": null,\n  \"effective_from\": null,\n  \"effective_to\": null,\n  \"exceptions\": []\n}",
+  "parse_ok": true,
+  "pred": {
+    "requirement_id": "941269-12",
+    "is_requirement": true,
+    "negative_reason": null,
+    "epistemic_status": "known",
+    "type": "numeric",
+    "subject": "individual_aid_amount",
+    "comparator": "less than or equal to",
+    "value": 15000,
+    "unit": "€",
+    "applicability": "individual aid amount cannot exceed 15,000 euros",
+    "jurisdiction": null,
+    "effective_from": null,
+    "effective_to": null,
+    "exceptions": []
+  },
+  "gold": {
+    "requirement_id": "942439-02",
+    "is_requirement": true,
+    "negative_reason": null,
+    "epistemic_status": "known",
+    "task": "T1",
+    "type": "numeric",
+    "subject": "aid.amount_max_per_beneficiary",
+    "comparator": "<=",
+    "value": 15000.0,
+    "unit": "EUR",
+    "applicability": "individual aid; may be raised to 25,000 € in exceptional extreme-need cases justified by municipal technical reports (see exceptions and record 942439-03)",
+    "jurisdiction": "ES-CN",
+    "effective_from": null,
+    "effective_to": null,
+    "exceptions": [
+      "extrema_necesidad_with_technical_justification_up_to_25000"
+    ],
+    "evidence": {
+      "document_id": "942439",
+      "section": "p8 (orig), §2.1",
+      "quote": "Las  ayudas  individuales  a  otorgar  no  podrán  superar  en  ningún  caso  la \ncantidad de QUINCE MIL EUROS (15.000,00.- €)",
+      "span_start": 18882,
+      "span_end": 19008
+    },
+    "notes": "Base cap. The exceptional increase is a separate record (942439-03) for atomicity."
+  },
+  "scores": {
+    "type": true,
+    "subject": false,
+    "comparator": false,
+    "is_requirement": true,
+    "epistemic_status": true,
+    "value_loose": true
+  }
+}

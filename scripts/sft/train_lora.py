@@ -43,6 +43,7 @@ training_args = SFTConfig(
     save_strategy="epoch",
     bf16=True,
     max_length=2048,
+    loss_type="nll",
 )
 
 # 6. Create the trainer

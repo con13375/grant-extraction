@@ -1,0 +1,55 @@
+{
+  "requirement_id": "942439-01",
+  "passage": "El crédito de la presente convocatoria asciende a un importe total de  CIENTO \nVEINTICINCO  MIL  EUROS (125.000,00.-€), que  se  imputará  con  cargo  a  la \naplicación presupuestaria 23100.78005, correspondiente al proyecto 26.3.14.",
+  "raw_output": "{\n  \"requirement_id\": \"941269-12\",\n  \"is_requirement\": true,\n  \"negative_reason\": null,\n  \"epistemic_status\": \"known\",\n  \"type\": \"numeric\",\n  \"subject\": \"total_budget\",\n  \"comparator\": \"=\",\n  \"value\": 125000,\n  \"unit\": \"€\",\n  \"applicability\": \"total budget of the current call, allocated to the budget line 23100.78005 for project 26.3.14\",\n  \"jurisdiction\": null,\n  \"effective_from\": null,\n  \"effective_to\": null,\n  \"exceptions\": []\n}",
+  "parse_ok": true,
+  "pred": {
+    "requirement_id": "941269-12",
+    "is_requirement": true,
+    "negative_reason": null,
+    "epistemic_status": "known",
+    "type": "numeric",
+    "subject": "total_budget",
+    "comparator": "=",
+    "value": 125000,
+    "unit": "€",
+    "applicability": "total budget of the current call, allocated to the budget line 23100.78005 for project 26.3.14",
+    "jurisdiction": null,
+    "effective_from": null,
+    "effective_to": null,
+    "exceptions": []
+  },
+  "gold": {
+    "requirement_id": "942439-01",
+    "is_requirement": true,
+    "negative_reason": null,
+    "epistemic_status": "known",
+    "task": "T1",
+    "type": "numeric",
+    "subject": "call.total_budget",
+    "comparator": "equals",
+    "value": 125000.0,
+    "unit": "EUR",
+    "applicability": "total credit of the call; charged to application 23100.78005, project 26.3.14",
+    "jurisdiction": "ES-CN",
+    "effective_from": null,
+    "effective_to": null,
+    "exceptions": [],
+    "evidence": {
+      "document_id": "942439",
+      "section": "p8 (orig), §2 Crédito presupuestario",
+      "quote": "El crédito de la presente convocatoria asciende a un importe total de  CIENTO \nVEINTICINCO  MIL  EUROS (125.000,00.-€), que  se  imputará  con  cargo  a  la \naplicación presupuestaria 23100.78005, correspondiente al proyecto 26.3.14.",
+      "span_start": 18643,
+      "span_end": 18876
+    },
+    "notes": "Budget ceiling of the call, not an applicant condition. Included as a positive because it is a stated fact about the call that T1 extraction should capture; if your rubric restricts 'requirements' to applicant-checkable conditions only, reclassify as a negative with reason 'budgetary_mechanic_not_applicant_condition' (same category as NEG-894743-02). Decide once, apply across all files."
+  },
+  "scores": {
+    "type": true,
+    "subject": false,
+    "comparator": false,
+    "is_requirement": true,
+    "epistemic_status": true,
+    "value_loose": true
+  }
+}

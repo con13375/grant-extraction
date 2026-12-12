@@ -1,0 +1,57 @@
+{
+  "requirement_id": "942439-07",
+  "passage": "Situación de necesidad e idoneidad para prestación del destinatario definitivo  \nde la ayuda, valorada por informes técnicos del Ayuntamiento",
+  "raw_output": "{\n  \"requirement_id\": \"941269-12\",\n  \"is_requirement\": true,\n  \"negative_reason\": null,\n  \"epistemic_status\": \"known\",\n  \"type\": \"document\",\n  \"subject\": \"situacion_necesidad_idoneidad\",\n  \"comparator\": \"contains\",\n  \"value\": [\n    \"informes_tecnicos_ayuntamiento\"\n  ],\n  \"unit\": null,\n  \"applicability\": \"technical reports from the Municipality assess the recipient's need and suitability for the aid\",\n  \"jurisdiction\": null,\n  \"effective_from\": null,\n  \"effective_to\": null,\n  \"exceptions\": []\n}",
+  "parse_ok": true,
+  "pred": {
+    "requirement_id": "941269-12",
+    "is_requirement": true,
+    "negative_reason": null,
+    "epistemic_status": "known",
+    "type": "document",
+    "subject": "situacion_necesidad_idoneidad",
+    "comparator": "contains",
+    "value": [
+      "informes_tecnicos_ayuntamiento"
+    ],
+    "unit": null,
+    "applicability": "technical reports from the Municipality assess the recipient's need and suitability for the aid",
+    "jurisdiction": null,
+    "effective_from": null,
+    "effective_to": null,
+    "exceptions": []
+  },
+  "gold": {
+    "requirement_id": "942439-07",
+    "is_requirement": true,
+    "negative_reason": null,
+    "epistemic_status": "known",
+    "task": "T1",
+    "type": "boolean",
+    "subject": "applicant.technical_need_and_suitability_assessed",
+    "comparator": null,
+    "value": true,
+    "unit": null,
+    "applicability": "situation of need and suitability for the definitive beneficiary, assessed by municipal technical reports",
+    "jurisdiction": "ES-CN",
+    "effective_from": null,
+    "effective_to": null,
+    "exceptions": [],
+    "evidence": {
+      "document_id": "942439",
+      "section": "p8 (orig), §4.1.1.d",
+      "quote": "Situación de necesidad e idoneidad para prestación del destinatario definitivo  \nde la ayuda, valorada por informes técnicos del Ayuntamiento",
+      "span_start": 22795,
+      "span_end": 22936
+    },
+    "notes": "Similar to 942439-06 but distinct: 06 is economic sufficiency, 07 is need/suitability. Both are technical-discretion-based; if you keep 06 ambiguous you may want 07 ambiguous too for consistency. Decide per the rubric question in 06's notes and apply uniformly."
+  },
+  "scores": {
+    "type": false,
+    "subject": false,
+    "comparator": false,
+    "is_requirement": true,
+    "epistemic_status": true,
+    "value_loose": false
+  }
+}

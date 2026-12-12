@@ -1,0 +1,75 @@
+{
+  "requirement_id": "942439-08",
+  "passage": "Las ayudas económicas podrán ser solicitadas por los vecinos y vecinas cuyos \nrecursos económicos mensuales no superen los siguientes umbrales económicos:",
+  "raw_output": "{\n  \"requirement_id\": \"example-03\",\n  \"is_requirement\": true,\n  \"negative_reason\": null,\n  \"epistemic_status\": \"known\",\n  \"task\": \"T1\",\n  \"type\": \"numeric\",\n  \"subject\": \"economic_assistance_eligibility\",\n  \"comparator\": \"less_than\",\n  \"value\": [],\n  \"unit\": \"EUR/month\",\n  \"applicability\": \"monthly income threshold for economic assistance eligibility\",\n  \"jurisdiction\": null,\n  \"effective_from\": null,\n  \"effective_to\": null,\n  \"exceptions\": []\n}",
+  "parse_ok": true,
+  "pred": {
+    "requirement_id": "example-03",
+    "is_requirement": true,
+    "negative_reason": null,
+    "epistemic_status": "known",
+    "task": "T1",
+    "type": "numeric",
+    "subject": "economic_assistance_eligibility",
+    "comparator": "less_than",
+    "value": [],
+    "unit": "EUR/month",
+    "applicability": "monthly income threshold for economic assistance eligibility",
+    "jurisdiction": null,
+    "effective_from": null,
+    "effective_to": null,
+    "exceptions": []
+  },
+  "gold": {
+    "requirement_id": "942439-08",
+    "is_requirement": true,
+    "negative_reason": null,
+    "epistemic_status": "known",
+    "task": "T1",
+    "type": "numeric",
+    "subject": "applicant.per_capita_monthly_income_threshold",
+    "comparator": "<=",
+    "value": null,
+    "unit": "EUR",
+    "constraint": {
+      "lhs": "renta_per_capita_familiar",
+      "op": "<=",
+      "rhs": "household_size_band_multiplier * SMI",
+      "bands": [
+        {
+          "household": "persona_sola",
+          "multiplier": 1.0
+        },
+        {
+          "household": "hasta_tres_personas",
+          "multiplier": 1.5
+        },
+        {
+          "household": "mas_de_tres_personas",
+          "multiplier": 2.5
+        }
+      ]
+    },
+    "applicability": "monthly economic resources of applicant; per-capita family income computed as sum of all household members' income minus monthly mortgage/rent expenses, capped at 65% of SMI",
+    "jurisdiction": "ES-CN",
+    "effective_from": null,
+    "effective_to": null,
+    "exceptions": [],
+    "evidence": {
+      "document_id": "942439",
+      "section": "p9 (orig), §4.1.2",
+      "quote": "Las ayudas económicas podrán ser solicitadas por los vecinos y vecinas cuyos \nrecursos económicos mensuales no superen los siguientes umbrales económicos:",
+      "span_start": 24289,
+      "span_end": 24443
+    },
+    "notes": "Quote anchors the rule; the band table and the deduction formula are in the same section but in a table + following paragraph. If you want the span to include the table, extend the quote to include 'Persona sola' etc., but tables may not survive text normalization cleanly. SMI value is an external reference (state budget law) — same known-vs-ambiguous question as 894743 records 02/08. I kept known because the *rule* is fully stated even though the SMI *value* is elsewhere."
+  },
+  "scores": {
+    "type": true,
+    "subject": false,
+    "comparator": false,
+    "is_requirement": true,
+    "epistemic_status": true,
+    "value_loose": false
+  }
+}
