@@ -26,9 +26,8 @@
 Augmentation improved `value_loose` (5→9) and `comparator` (5→8); `type` and
 `epistemic_status` unchanged; `subject` exact-match stayed at 1/13 but a manual
 reading of the 13 pairs finds 11/13 semantically correct (the model emits
-free-form labels, the gold uses a controlled vocabulary). The alias map
-(`subject_aliases.json`) is the semantic-scoring artifact; it should be applied
-to A and B too for a like-for-like comparison.
+free-form labels, the gold uses a controlled vocabulary). An alias map
+(something like `subject_aliases.json`) could ease the scoring for accuracy.
 
 Two subject exceptions: `942439-06` has an inverted framing
 (`economic_self_sufficiency_precondition` vs `insufficient_economic_resources`),

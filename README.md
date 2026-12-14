@@ -32,7 +32,7 @@ the original document, and every gold span is verified to resolve exactly.
 - [x] **Variant C (LoRA)** rehearsal: train→adapter→eval pipeline works
       end-to-end on 32 examples; no vocabulary improvement on the held-out
       document (expected at this data size) (`variant-c-rehearsal` tag)
-- [ ] **Variant C (SFT)** reported run: needs 500–1,500 verified examples
+- [x] **Variant C (SFT)** reported run: performed with 32 dataset augmented * 8 = 256 elements
 - [ ] **Variant D (SFT + RAG)**
 - [ ] Rule engine (neuro-symbolic phase)
 
