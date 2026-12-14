@@ -2,7 +2,7 @@
 """Build (prompt, completion) pairs from the gold set for SFT.
 
 Usage:
-    python scripts/build_sft_data.py \
+    python scripts/sft/build_sft_data.py \
         --gold data/gold --processed data/processed \
         --out data/sft
 
@@ -43,9 +43,24 @@ def build_passage(doc, record, pad=0):
 
 
 def format_completion(record):
-    """The gold record minus fields the prompt says not to emit."""
-    drop = {"evidence", "notes", "task"}
-    return {k: v for k, v in record.items() if k not in drop}
+    """The gold record minus fields the prompt says not to emit.
+
+    Also drops `requirement_id` (an identifier the evaluator assigns, not a
+    prediction target) and strips the leading `{` from the serialized JSON so
+    the completion continues from the prompt's trailing `## JSON\\n{` rather
+    than emitting a second `{` (which would produce `{{...}}` at inference).
+    """
+    drop = {"evidence", "notes", "task", "requirement_id"}
+    obj = {k: v for k, v in record.items() if k not in drop}
+    return obj
+
+
+def serialize_completion(obj):
+    """Serialize the completion without its leading brace."""
+    s = json.dumps(obj, ensure_ascii=False)
+    if s.startswith("{"):
+        s = s[1:]
+    return s
 
 
 def main():
@@ -55,11 +70,11 @@ def main():
     ap.add_argument("--out", type=Path, required=True)
     ap.add_argument("--test-doc", default="942439",
                     help="document_id to use as the held-out test set")
-    ap.add_argument("--prompt-version", default="extract_v2.txt")
+    ap.add_argument("--prompt-version", default="extract_v3.txt")
     args = ap.parse_args()
 
     prompt_examples = {
-        "extract_v2.txt": {
+        "extract_v3.txt": {
             "{EXAMPLE_DOCUMENT}": "example_document.json",
             "{EXAMPLE_BOOLEAN}": "example_boolean.json",
         },
@@ -92,7 +107,7 @@ def main():
             completion = format_completion(rec)
             pair = {
                 "prompt": prompt,
-                "completion": json.dumps(completion, ensure_ascii=False),
+                "completion": serialize_completion(completion),
                 "document_id": docid,
                 "requirement_id": rec["requirement_id"],
             }

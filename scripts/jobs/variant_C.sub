@@ -1,7 +1,7 @@
 executable = /lhome/ific/d/dancon/grant-extraction/scripts/jobs/variant_C.sh
-output     = /lhome/ific/d/dancon/grant-extraction/runs/variant_c/eval.$(ClusterId).$(ProcId).out
-error      = /lhome/ific/d/dancon/grant-extraction/runs/variant_c/eval.$(ClusterId).$(ProcId).err
-log        = /lhome/ific/d/dancon/grant-extraction/runs/variant_c/eval.$(ClusterId).log
+output     = /lhome/ific/d/dancon/grant-extraction/runs/variant_c_augmented/eval.$(ClusterId).$(ProcId).out
+error      = /lhome/ific/d/dancon/grant-extraction/runs/variant_c_augmented/eval.$(ClusterId).$(ProcId).err
+log        = /lhome/ific/d/dancon/grant-extraction/runs/variant_c_augmented/eval.$(ClusterId).log
 
 request_GPUs = 1
 request_CPUs = 1

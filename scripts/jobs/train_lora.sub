@@ -1,7 +1,7 @@
 executable = /lhome/ific/d/dancon/grant-extraction/scripts/jobs/train_lora.sh
-output     = /lhome/ific/d/dancon/grant-extraction/runs/variant_c/train.$(ClusterId).$(ProcId).out
-error      = /lhome/ific/d/dancon/grant-extraction/runs/variant_c/train.$(ClusterId).$(ProcId).err
-log        = /lhome/ific/d/dancon/grant-extraction/runs/variant_c/train.$(ClusterId).log
+output     = /lhome/ific/d/dancon/grant-extraction/runs/variant_c_augmented/train.$(ClusterId).$(ProcId).out
+error      = /lhome/ific/d/dancon/grant-extraction/runs/variant_c_augmented/train.$(ClusterId).$(ProcId).err
+log        = /lhome/ific/d/dancon/grant-extraction/runs/variant_c_augmented/train.$(ClusterId).log
 
 request_GPUs = 1
 request_CPUs = 1

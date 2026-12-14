@@ -1,0 +1,14 @@
+{
+  "source_train": "data/sft/train.jsonl",
+  "n_original": 32,
+  "variants_per_pair": 8,
+  "n_augmented": 256,
+  "n_total": 288,
+  "variant_types": [
+    "example_order_swap",
+    "instruction_paraphrase",
+    "field_order_shuffle"
+  ],
+  "test_doc_excluded": "942439",
+  "seed": 42
+}

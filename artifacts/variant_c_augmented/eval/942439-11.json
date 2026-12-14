@@ -1,0 +1,58 @@
+{
+  "requirement_id": "942439-11",
+  "passage": "En ningún caso podrán ser destinatarios finales de las ayudas de este Programa de  \nRehabilitación de Vivienda 2024, aquellos que hayan sido beneficiarios de ayudas con  \ncargo  a  programas  de  ejercicios  anteriores,  salvo  supuestos  excepcionales  en  que  \ntécnicamente se justifique por el Ayuntamiento que el beneficiario sigue sin disponer de  \nrecursos  económicos  suficientes,  que  se  trate  de  obras  distintas  a  otras  ya  \nsubvencionadas y que la finalidad de dichas obras a subvencionar sea la consecución de  \nlas condiciones mínimas de habitabilidad de la vivienda.",
+  "raw_output": "{\"is_requirement\": true, \"negative_reason\": null, \"epistemic_status\": \"known\", \"type\": \"boolean\", \"subject\": \"final_recipient_exclusive_this_program_only\", \"comparator\": null, \"value\": true, \"unit\": null, \"applicability\": \"previously benefited from prior-year aid; exception if technically justified by the Municipality that beneficiary still lacks sufficient economic resources, and works are distinct from previously subsidized ones and aim to achieve minimum living conditions\", \"jurisdiction\": \"ES\", \"effective_from\": \"2026-11-03\", \"effective_to\": null, \"exceptions\": [\"previously_benefited_prior_year_aid_exception\"]}",
+  "parse_ok": true,
+  "pred": {
+    "is_requirement": true,
+    "negative_reason": null,
+    "epistemic_status": "known",
+    "type": "boolean",
+    "subject": "final_recipient_exclusive_this_program_only",
+    "comparator": null,
+    "value": true,
+    "unit": null,
+    "applicability": "previously benefited from prior-year aid; exception if technically justified by the Municipality that beneficiary still lacks sufficient economic resources, and works are distinct from previously subsidized ones and aim to achieve minimum living conditions",
+    "jurisdiction": "ES",
+    "effective_from": "2026-11-03",
+    "effective_to": null,
+    "exceptions": [
+      "previously_benefited_prior_year_aid_exception"
+    ]
+  },
+  "gold": {
+    "requirement_id": "942439-11",
+    "is_requirement": true,
+    "negative_reason": null,
+    "epistemic_status": "known",
+    "task": "T1",
+    "type": "boolean",
+    "subject": "applicant.not_prior_beneficiary_of_same_programme",
+    "comparator": null,
+    "value": true,
+    "unit": null,
+    "applicability": "exclusion from being final recipient if previously benefited from Rehabilitación de Vivienda programmes in prior years; exception only if municipal technical justification shows continuing insufficient resources, works are different from those already subsidised, and their purpose is achieving minimum habitability conditions",
+    "jurisdiction": "ES-CN",
+    "effective_from": null,
+    "effective_to": null,
+    "exceptions": [
+      "prior_beneficiary_exception_requires: (i) technical justification of continuing insufficient resources, (ii) works distinct from already-subsidised works, (iii) purpose is minimum habitability"
+    ],
+    "evidence": {
+      "document_id": "942439",
+      "section": "p9 (orig), §4.1.4",
+      "quote": "En ningún caso podrán ser destinatarios finales de las ayudas de este Programa de  \nRehabilitación de Vivienda 2024, aquellos que hayan sido beneficiarios de ayudas con  \ncargo  a  programas  de  ejercicios  anteriores,  salvo  supuestos  excepcionales  en  que  \ntécnicamente se justifique por el Ayuntamiento que el beneficiario sigue sin disponer de  \nrecursos  económicos  suficientes,  que  se  trate  de  obras  distintas  a  otras  ya  \nsubvencionadas y que la finalidad de dichas obras a subvencionar sea la consecución de  \nlas condiciones mínimas de habitabilidad de la vivienda.",
+      "span_start": 25214,
+      "span_end": 25803
+    },
+    "notes": "Exception has three cumulative conditions — a good test of whether the extractor preserves all three rather than collapsing them. Note the text says 'Programa de Rehabilitación de Vivienda 2024' — a stale year reference (the call is 2026-era). Flag as a temporal inconsistency in the source; the rule likely refers to prior-year programmes generally. Worth a note in the annotation guide on stale references."
+  },
+  "scores": {
+    "type": true,
+    "subject": false,
+    "comparator": true,
+    "is_requirement": true,
+    "epistemic_status": true,
+    "value_loose": true
+  }
+}

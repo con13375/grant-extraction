@@ -1,0 +1,23 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "train_file": "/lhome/ific/d/dancon/grant-extraction/data/sft/train_augmented.jsonl",
+  "n_train": 288,
+  "epochs": 1,
+  "per_device_train_batch_size": 1,
+  "gradient_accumulation_steps": 4,
+  "learning_rate": 0.0002,
+  "lora": {
+    "r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "target_modules": [
+      "k_proj",
+      "q_proj",
+      "o_proj",
+      "v_proj"
+    ]
+  },
+  "elapsed_seconds": 96.35014462471008,
+  "out_dir": "/lhome/ific/d/dancon/grant-extraction/runs/variant_c_augmented/lora-adapter"
+}

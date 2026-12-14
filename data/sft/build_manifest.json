@@ -1,5 +1,5 @@
 {
-  "prompt_version": "extract_v2.txt",
+  "prompt_version": "extract_v3.txt",
   "system": "You are a precise extraction engine. Output only valid JSON.",
   "test_doc": "942439",
   "n_train": 32,

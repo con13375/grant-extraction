@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Variant C evaluation: run the fine-tuned adapter over a gold file.
 
-Same per-record loop as variant_A.py (gold-span passage, extract_v2 prompt,
+Same per-record loop as variant_A.py (gold-span passage, extract_v2/extract_v3 prompt,
 same scoring), but the model is the base Qwen 2.5 7B + the LoRA adapter
 trained in variant C.
 
@@ -28,7 +28,7 @@ PROMPTS_DIR = Path("/lhome/ific/d/dancon/grant-extraction/prompts")
 PASSAGE_PAD = 0  # same as the A baseline (extract_v2/pad0)
 
 PROMPT_EXAMPLES = {
-    "extract_v2.txt": {
+    "extract_v3.txt": {
         "{EXAMPLE_DOCUMENT}": "example_document.json",
         "{EXAMPLE_BOOLEAN}": "example_boolean.json",
     },
@@ -89,7 +89,7 @@ def main():
     ap.add_argument("--adapter", type=Path, required=True,
                     help="path to the saved LoRA adapter directory")
     ap.add_argument("--out", type=Path, default=RUNS_DIR / "variant_c" / "eval")
-    ap.add_argument("--prompt-version", default="extract_v2.txt")
+    ap.add_argument("--prompt-version", default="extract_v3.txt")
     args = ap.parse_args()
 
     args.out.mkdir(parents=True, exist_ok=True)

@@ -1,0 +1,54 @@
+{
+  "requirement_id": "942439-05",
+  "passage": "Ninguno  de  los  miembros  de  la  unidad  familiar  podrá  ser  titular  de  otra \nvivienda.",
+  "raw_output": "{\"is_requirement\": true, \"negative_reason\": null, \"epistemic_status\": \"known\", \"type\": \"boolean\", \"subject\": \"exclusivity_titulo_vivienda\", \"comparator\": null, \"value\": true, \"unit\": null, \"applicability\": \"at most one household member can be titular of another housing unit; violation excludes from aid payment\", \"jurisdiction\": \"ES\", \"effective_from\": \"2026-11-03\", \"effective_to\": null, \"exceptions\": []}",
+  "parse_ok": true,
+  "pred": {
+    "is_requirement": true,
+    "negative_reason": null,
+    "epistemic_status": "known",
+    "type": "boolean",
+    "subject": "exclusivity_titulo_vivienda",
+    "comparator": null,
+    "value": true,
+    "unit": null,
+    "applicability": "at most one household member can be titular of another housing unit; violation excludes from aid payment",
+    "jurisdiction": "ES",
+    "effective_from": "2026-11-03",
+    "effective_to": null,
+    "exceptions": []
+  },
+  "gold": {
+    "requirement_id": "942439-05",
+    "is_requirement": true,
+    "negative_reason": null,
+    "epistemic_status": "known",
+    "task": "T1",
+    "type": "boolean",
+    "subject": "household.no_other_dwelling",
+    "comparator": null,
+    "value": true,
+    "unit": null,
+    "applicability": "no member of the family unit may own another dwelling",
+    "jurisdiction": "ES-CN",
+    "effective_from": null,
+    "effective_to": null,
+    "exceptions": [],
+    "evidence": {
+      "document_id": "942439",
+      "section": "p8 (orig), §4.1.1.b",
+      "quote": "Ninguno  de  los  miembros  de  la  unidad  familiar  podrá  ser  titular  de  otra \nvivienda.",
+      "span_start": 22468,
+      "span_end": 22562
+    },
+    "notes": "Clean applicant-checkable condition. Requires a `household_members` list in the synthetic profile, each with a `dwelling_title` attribute."
+  },
+  "scores": {
+    "type": true,
+    "subject": false,
+    "comparator": true,
+    "is_requirement": true,
+    "epistemic_status": true,
+    "value_loose": true
+  }
+}
