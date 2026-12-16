@@ -1,0 +1,71 @@
+{
+  "requirement_id": "942439-10",
+  "query": "applicant.tax and ss current and no debt with ayuntamiento generally required under art. 13 Ley 38/2003, but the tax/SS-current and no-vencid-debt-with-Tacoronte conditions are EXCEPTED for this subsidy because of its social character (criterios socioeconómicos)",
+  "retrieved": [
+    {
+      "chunk_id": "942439-039",
+      "score": 0.5887,
+      "span_start": 34871,
+      "span_end": 35838
+    }
+  ],
+  "passage": "k. Declaración responsable de no encontrarse la persona solicitante incursa en  \nlas prohibiciones para ser persona beneficiaria previstas en el artículo 13.2  \nde la Ley General de subvenciones; aunque se exceptúa, por la naturaleza de \nla subvención, de un marcado carácter social, en el que para la concesión se  \ntienen en cuenta criterios socioeconómicos, el de encontrarse al corriente en \nel cumplimiento de las obligaciones tributarias y con la Seguridad Social,  \nimpuestas  por  las  disposiciones  vigentes  y  no  tener  deudas  tributarias  \nCód. Validación: 79QWWJT69SQQENGZJQC26GZNN \nVerificación: https://tacoronte.sedelectronica.es/ \nDocumento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 14 de 38 \nDECRETO\nNúmero: 2026-4092   Fecha: 16/11/2026Plaza del Cristo nº 1, 38350 Tacoronte-Santa Cruz de Tenerife. Teléfono: 922561350 - \nwww.tacoronte.es  \nvencidas pendientes de pago con el Ayuntamiento de Tacoronte.(Anexo III)\n",
+  "input_tokens": 1220,
+  "generated_tokens": 176,
+  "elapsed_seconds": 8.781867504119873,
+  "raw_output": "{\"is_requirement\": true, \"negative_reason\": null, \"epistemic_status\": \"known\", \"type\": \"boolean\", \"subject\": \"cumulative_debt_exemption_art13.2_precondition\", \"comparator\": null, \"value\": true, \"unit\": null, \"applicability\": \"precondition for being a beneficiary per article 13.2 prohibition; exemption applies due to the prize's non-social nature, considering socio-economic criteria and current tax and SS compliance / no tax debts pendientes de pago with Tacoronte\", \"jurisdiction\": \"ES-VC\", \"effective_from\": \"2026-11-16\", \"effective_to\": null, \"exceptions\": [\"tax_and_SS_compliance_current\", \"no_tax_debts_pendientes_de_pago_Tacoronte\"]}",
+  "parse_ok": true,
+  "pred": {
+    "is_requirement": true,
+    "negative_reason": null,
+    "epistemic_status": "known",
+    "type": "boolean",
+    "subject": "cumulative_debt_exemption_art13.2_precondition",
+    "comparator": null,
+    "value": true,
+    "unit": null,
+    "applicability": "precondition for being a beneficiary per article 13.2 prohibition; exemption applies due to the prize's non-social nature, considering socio-economic criteria and current tax and SS compliance / no tax debts pendientes de pago with Tacoronte",
+    "jurisdiction": "ES-VC",
+    "effective_from": "2026-11-16",
+    "effective_to": null,
+    "exceptions": [
+      "tax_and_SS_compliance_current",
+      "no_tax_debts_pendientes_de_pago_Tacoronte"
+    ]
+  },
+  "gold": {
+    "requirement_id": "942439-10",
+    "is_requirement": true,
+    "negative_reason": null,
+    "epistemic_status": "known",
+    "task": "T1",
+    "type": "boolean",
+    "subject": "applicant.tax_and_ss_current_and_no_debt_with_ayuntamiento",
+    "comparator": null,
+    "value": true,
+    "unit": null,
+    "applicability": "generally required under art. 13 Ley 38/2003, but the tax/SS-current and no-vencid-debt-with-Tacoronte conditions are EXCEPTED for this subsidy because of its social character (criterios socioeconómicos)",
+    "jurisdiction": "ES-CN",
+    "effective_from": null,
+    "effective_to": null,
+    "exceptions": [
+      "excepted_for_social_character_of_subsidy"
+    ],
+    "evidence": {
+      "document_id": "942439",
+      "section": "p8-9 (orig), §4.1.1.f",
+      "quote": "naturaleza de la subvención, de un marcado carácter social, en el que para la concesión  \nse  tienen  en  cuenta  criterios  socioeconómicos,  el  de  encontrarse  al  corriente  en el \ncumplimiento de las obligaciones tributarias y con  la Seguridad Social, impuestas por  \nlas disposiciones vigentes y no tener deudas tributarias vencidas pendientes de pago con \nel Ayuntamiento de Tacoronte.",
+      "span_start": 23552,
+      "span_end": 23946
+    },
+    "notes": "An exception-to-the-general-rule structure. Important semantic point for rule extraction: the art.13 requirements apply *except* the tax/SS and municipal-debt conditions. A naive extractor will invert this and require tax/SS currentness. Good test case."
+  },
+  "scores": {
+    "type": true,
+    "subject": false,
+    "comparator": true,
+    "is_requirement": true,
+    "epistemic_status": true,
+    "value_loose": true
+  }
+}

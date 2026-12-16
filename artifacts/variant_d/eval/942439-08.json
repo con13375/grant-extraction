@@ -1,0 +1,85 @@
+{
+  "requirement_id": "942439-08",
+  "query": "applicant.per capita monthly income threshold monthly economic resources of applicant; per-capita family income computed as sum of all household members' income minus monthly mortgage/rent expenses, capped at 65% of SMI",
+  "retrieved": [
+    {
+      "chunk_id": "942439-053",
+      "score": 0.7127,
+      "span_start": 49994,
+      "span_end": 54125
+    }
+  ],
+  "passage": "9.- CRITERIOS PARA OTORGAR LA SUBVENCIÓN Y SU \nPONDERACIÓN.\nA-   Criterios de carácter económico:\nA.1 Personas Solicitantes que pertenezcan a unidades familiares cuyas rentas per cápita \nmensuales no superen los 300,00 €:\nUnidad familiar Puntuación\nUna persona 8 puntos\nDos personas 10 puntos\nFamilias de tres personas 12 puntos\nFamilias de cuatro personas 14 puntos\nFamilias de cinco o más personas 16 puntos\nA.2. Personas solicitantes que pertenezcan a unidades familiares cuyas rentas per cápita \nmensuales superen los 300,00€.\nUnidad familiar Puntuación\nUna persona 3 puntos\nDos personas 5 puntos\nFamilias de tres personas 7 puntos\nCód. Validación: 79QWWJT69SQQENGZJQC26GZNN \nVerificación: https://tacoronte.sedelectronica.es/ \nDocumento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 19 de 38 \nDECRETO\nNúmero: 2026-4092   Fecha: 16/11/2026Plaza del Cristo nº 1, 38350 Tacoronte-Santa Cruz de Tenerife. Teléfono: 922561350 - \nwww.tacoronte.es  \nFamilias de cuatro personas 9 puntos\nFamilias de cinco o más personas 11 puntos\n*Aquellas familias que cuenten con menores de edad  se le sumarán 3 puntos por cada  \nuno.\nPara la baremación de la renta per cápita familiar se sumarán los ingresos de todos los  \nmiembros de la unidad familiar de convivencia, en los términos indicados en la base  \nsegunda apartado segundo, de la presente ordenanza.\nB.- Personas en situación de discapacidad o mayores dependientes se valorará hasta un  \nmáximo de 20 puntos conforme a los siguientes criterios:\nUn persona  mayor/dependiente y/o \ndiscapacidad integrando la unidad\nfamiliar\n10 puntos\nDos o más personas mayores/ \ndependientes y/o discapacidad\nintegrando la unidad familiar\n20 puntos\nC.- Personas que acrediten la condición de violencia de género o víctima de violencia  \ndoméstica mediante certificación de la Administración competente o por sentencia u  \norden de protección:2 puntos.\nD.-Situación de la vivienda según el tipo de obra a realizar:\nDeficiencias estructurales en la \nvivienda, refuerzo o sustitución parcial\nde los elementos estructurales.\n5 puntos\nMejora  de  la  condiciones  de  \naccesibilidad  mediante  supresión  de  \nbarreras arquitectónicas  y dotación de\nelementos accesibles.\n4 puntos\nMejora  las  condiciones  de  \nestanqueidad,  mediante  actuaciones  en \nmateria   de   impermeabilización,\naislamiento térmico, acabados, etc.\n6 puntos máximo:\nCubierta 3 puntos \nResto de actuaciones 3 puntos\nMejora de las condiciones de \niluminación y ventilación de las\nestancias, carpintería, etc.\n3 puntos\nObras que permitan la adaptación a la  \nnormativa vigente en materia de agua,  \ngas,  electricidad,  protección  contra\nincendio, etc.\nMás del 50% vivienda 4 puntos\nHasta el 50% vivienda 2 puntos\nMejoras  en  la  disposición  y  \ndimensiones de las piezas principales de \nla vivienda (dormitorios, estar, cocina),  \nmediante adaptación de la distribución,\ny destinada a mejorar las condiciones de\n3 puntos\nCód. Validación: 79QWWJT69SQQENGZJQC26GZNN \nVerificación: https://tacoronte.sedelectronica.es/ \nDocumento firmado electrónicamente desde la plataforma esPublico Gestiona | Página 20 de 38 \nDECRETO\nNúmero: 2026-4092   Fecha: 16/11/2026Plaza del Cristo nº 1, 38350 Tacoronte-Santa Cruz de Tenerife. Teléfono: 922561350 - \nwww.tacoronte.es  \nhabitabilidad.\nMejoras  en  la  disposición  y  \ndimensiones  de  las  piezas  \ncomplementarias de la vivienda  (baño, \nsolana,  trasteros,  etc.),  mediante\nadaptación de la distribución\n2 puntos\nActuaciones  destinadas  a  trámites  \nadministrativos  entre  los  que  se  \nincluyen  aquellos  tendentes  a  la  \nlegalización de la vivienda (gastos de\ngestión, notaria, honorarios facultativos, \netc.).\n4 puntos\nNo obstante, en supuestos excepcionales de extrema necesidad, el Ayuntamiento podrá  \nincrementar la citada cuantía en base a los informes técnicos municipales justificativos,  \ncon el objeto de poder atender y solucionar globalmente alguna de las deficiencias de la  \nvivienda. De dichos informes se deberá dejar constancia en todo caso en el expediente,  \ny estos supuestos gozarán de 5 puntos adicionales.\n10.-COMPATIBILIDAD.\n",
+  "input_tokens": 2189,
+  "generated_tokens": 115,
+  "elapsed_seconds": 5.7871317863464355,
+  "raw_output": "{\"is_requirement\": true, \"negative_reason\": null, \"epistemic_status\": \"known\", \"type\": \"numeric\", \"subject\": \"economic_criterion_rent_threshold\", \"comparator\": \"<=\", \"value\": 300.0, \"unit\": \"EUR/month/person\", \"applicability\": \"rent per capita threshold; actual income not considered\", \"jurisdiction\": \"ES-VC\", \"effective_from\": \"2026-11-16\", \"effective_to\": null, \"exceptions\": []}",
+  "parse_ok": true,
+  "pred": {
+    "is_requirement": true,
+    "negative_reason": null,
+    "epistemic_status": "known",
+    "type": "numeric",
+    "subject": "economic_criterion_rent_threshold",
+    "comparator": "<=",
+    "value": 300.0,
+    "unit": "EUR/month/person",
+    "applicability": "rent per capita threshold; actual income not considered",
+    "jurisdiction": "ES-VC",
+    "effective_from": "2026-11-16",
+    "effective_to": null,
+    "exceptions": []
+  },
+  "gold": {
+    "requirement_id": "942439-08",
+    "is_requirement": true,
+    "negative_reason": null,
+    "epistemic_status": "known",
+    "task": "T1",
+    "type": "numeric",
+    "subject": "applicant.per_capita_monthly_income_threshold",
+    "comparator": "<=",
+    "value": null,
+    "unit": "EUR",
+    "constraint": {
+      "lhs": "renta_per_capita_familiar",
+      "op": "<=",
+      "rhs": "household_size_band_multiplier * SMI",
+      "bands": [
+        {
+          "household": "persona_sola",
+          "multiplier": 1.0
+        },
+        {
+          "household": "hasta_tres_personas",
+          "multiplier": 1.5
+        },
+        {
+          "household": "mas_de_tres_personas",
+          "multiplier": 2.5
+        }
+      ]
+    },
+    "applicability": "monthly economic resources of applicant; per-capita family income computed as sum of all household members' income minus monthly mortgage/rent expenses, capped at 65% of SMI",
+    "jurisdiction": "ES-CN",
+    "effective_from": null,
+    "effective_to": null,
+    "exceptions": [],
+    "evidence": {
+      "document_id": "942439",
+      "section": "p9 (orig), §4.1.2",
+      "quote": "Las ayudas económicas podrán ser solicitadas por los vecinos y vecinas cuyos \nrecursos económicos mensuales no superen los siguientes umbrales económicos:",
+      "span_start": 24289,
+      "span_end": 24443
+    },
+    "notes": "Quote anchors the rule; the band table and the deduction formula are in the same section but in a table + following paragraph. If you want the span to include the table, extend the quote to include 'Persona sola' etc., but tables may not survive text normalization cleanly. SMI value is an external reference (state budget law) — same known-vs-ambiguous question as 894743 records 02/08. I kept known because the *rule* is fully stated even though the SMI *value* is elsewhere."
+  },
+  "scores": {
+    "type": true,
+    "subject": false,
+    "comparator": true,
+    "is_requirement": true,
+    "epistemic_status": true,
+    "value_loose": false
+  }
+}

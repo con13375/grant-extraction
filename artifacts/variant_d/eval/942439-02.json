@@ -1,0 +1,70 @@
+{
+  "requirement_id": "942439-02",
+  "query": "aid.amount max per beneficiary individual aid; may be raised to 25,000 € in exceptional extreme-need cases justified by municipal technical reports (see exceptions and record 942439-03)",
+  "retrieved": [
+    {
+      "chunk_id": "942439-013",
+      "score": 0.7369,
+      "span_start": 18877,
+      "span_end": 19709
+    }
+  ],
+  "passage": "2.1. Las  ayudas  individuales  a  otorgar  no  podrán  superar  en  ningún  caso  la \ncantidad de QUINCE MIL EUROS (15.000,00.- €)\nNo  obstante,  en  supuestos  excepcionales  de  extrema  necesidad,  se  podrá  \nincrementar la citada cuantía en base a los informes técnicos municipales justificativos,  \ncon el objeto de poder atender y solucionar globalmente alguna de las deficiencias de la  \nvivienda, sin que en ningún caso, el importe final de las ayudas a otorgar por persona  \nbeneficiaria  supere la cantidad  de VEINTICINCO MIL EUROS (25.000,00.-€). De  \ndichos informes se deberá dejar constancia en todo caso en el expediente.\n2.3 La financiación de las subvenciones a conceder conforme a las presentes bases \nse realizará con cargo al Ayuntamiento de Tacoronte en su totalidad.\n3.-OBJETO Y FINALIDAD DE LA SUBVENCIÓN.\n",
+  "input_tokens": 1166,
+  "generated_tokens": 209,
+  "elapsed_seconds": 10.22741174697876,
+  "raw_output": "{\"is_requirement\": true, \"negative_reason\": null, \"epistemic_status\": \"known\", \"type\": \"numeric\", \"subject\": \"aid_max_amount_per_person_quintile_1\", \"comparator\": \"<=\", \"value\": 15000.0, \"unit\": \"EUR\", \"applicability\": \"direct payment to beneficiary; ceiling QUINCE MIL EUROS (15.000,00.- €); can be increased to VEINTICINCO MIL EUROS (25.000,00.- €) in exceptional cases of extreme need based on municipal technical reports justifying the increase; total amount per beneficiary cannot exceed VEINTICINCO MIL EUROS (25.000,00.- €)\", \"jurisdiction\": \"ES-VC\", \"effective_from\": \"2026-11-11\", \"effective_to\": null, \"exceptions\": [\"extreme_need_per_case_basis\"]}",
+  "parse_ok": true,
+  "pred": {
+    "is_requirement": true,
+    "negative_reason": null,
+    "epistemic_status": "known",
+    "type": "numeric",
+    "subject": "aid_max_amount_per_person_quintile_1",
+    "comparator": "<=",
+    "value": 15000.0,
+    "unit": "EUR",
+    "applicability": "direct payment to beneficiary; ceiling QUINCE MIL EUROS (15.000,00.- €); can be increased to VEINTICINCO MIL EUROS (25.000,00.- €) in exceptional cases of extreme need based on municipal technical reports justifying the increase; total amount per beneficiary cannot exceed VEINTICINCO MIL EUROS (25.000,00.- €)",
+    "jurisdiction": "ES-VC",
+    "effective_from": "2026-11-11",
+    "effective_to": null,
+    "exceptions": [
+      "extreme_need_per_case_basis"
+    ]
+  },
+  "gold": {
+    "requirement_id": "942439-02",
+    "is_requirement": true,
+    "negative_reason": null,
+    "epistemic_status": "known",
+    "task": "T1",
+    "type": "numeric",
+    "subject": "aid.amount_max_per_beneficiary",
+    "comparator": "<=",
+    "value": 15000.0,
+    "unit": "EUR",
+    "applicability": "individual aid; may be raised to 25,000 € in exceptional extreme-need cases justified by municipal technical reports (see exceptions and record 942439-03)",
+    "jurisdiction": "ES-CN",
+    "effective_from": null,
+    "effective_to": null,
+    "exceptions": [
+      "extrema_necesidad_with_technical_justification_up_to_25000"
+    ],
+    "evidence": {
+      "document_id": "942439",
+      "section": "p8 (orig), §2.1",
+      "quote": "Las  ayudas  individuales  a  otorgar  no  podrán  superar  en  ningún  caso  la \ncantidad de QUINCE MIL EUROS (15.000,00.- €)",
+      "span_start": 18882,
+      "span_end": 19008
+    },
+    "notes": "Base cap. The exceptional increase is a separate record (942439-03) for atomicity."
+  },
+  "scores": {
+    "type": true,
+    "subject": false,
+    "comparator": true,
+    "is_requirement": true,
+    "epistemic_status": true,
+    "value_loose": true
+  }
+}

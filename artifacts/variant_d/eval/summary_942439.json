@@ -1,0 +1,42 @@
+{
+  "gold_file": "/lhome/ific/d/dancon/grant-extraction/data/gold/942439.json",
+  "prompt_version": "extract_v3.txt",
+  "adapter": "/lhome/ific/d/dancon/grant-extraction/runs/variant_c_augmented/lora-adapter",
+  "retriever": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "k": 1,
+  "filter_doc": true,
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "dtype": "torch.bfloat16",
+  "n_records": 13,
+  "n_parse_ok": 13,
+  "field_accuracy": {
+    "type": [
+      9,
+      13
+    ],
+    "subject": [
+      1,
+      13
+    ],
+    "comparator": [
+      8,
+      13
+    ],
+    "is_requirement": [
+      13,
+      13
+    ],
+    "epistemic_status": [
+      12,
+      13
+    ],
+    "value_loose": [
+      6,
+      13
+    ]
+  },
+  "total_input_tokens": 15137,
+  "total_generated_tokens": 1972,
+  "total_elapsed_seconds": 99.42203259468079
+}

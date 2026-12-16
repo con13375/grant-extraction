@@ -1,0 +1,75 @@
+{
+  "requirement_id": "942439-12",
+  "query": "application window applications outside the window are not admitted; both endpoints to be resolved once the BOP publication date is known",
+  "retrieved": [
+    {
+      "chunk_id": "942439-031",
+      "score": 0.455,
+      "span_start": 31006,
+      "span_end": 32383
+    }
+  ],
+  "passage": "6.- FORMA Y PLAZO DE PRESENTACIÓN DE SOLICITUDES.\n6.1 Presentación de solicitudes:\nEl plazo de presentación de solicitudes será de quince días hábiles, que comenzará  \nel día siguiente a la publicación del extracto de la convocatoria de la Base de \nDatos  Nacional  de  Subvenciones  en  el  Boletín  Oficial  de  la  Provincia.  Las  \nsolicitudes presentadas fuera de plazo, no será admitidas.\nQuienes deseen tomar parte en la selección deberán hacerlo constar cumplimentando la  \ninstancia establecida al efecto por el Ayuntamiento de Tacoronte, que se ajustará al  \nmodelo que figura como Anexo I del presente y que se podrá descargar gratuitamente \nde la página Web de esta Entidad, www.tacoronte.es, u obtener en el Registro General  \nde este Ayuntamiento, ubicado en la Plaza del Cristo, 1, Tacoronte, en horario de lunes  \na viernes, dentro del horario de atención al público- o en las demás oficinas públicas  \nprevistas en el artículo 16.4 de la Ley 39/2015, de 1 de octubre, del Procedimiento  \nAdministrativo Común de las Administraciones Públicas.\nLa instancia también podrá ser presentada por sede electrónica.\nA la instancia solicitando la ayuda se acompañarán los siguientes documentos:\na. Fotocopia compulsada o fotocopia acompañada de original para su \ncotejo, del Documento Nacional de Identidad.\nb. Copia del libro de familia.\nc. Certificado de convivencia.\n",
+  "input_tokens": 1280,
+  "generated_tokens": 148,
+  "elapsed_seconds": 7.529807090759277,
+  "raw_output": "{\"is_requirement\": true, \"negative_reason\": null, \"epistemic_status\": \"known\", \"type\": \"document\", \"subject\": \"submitted_documents\", \"comparator\": \"contains\", \"value\": [\"dni_copy_or_original_for_comparison\", \"libro_de_familia_copy\", \"certificado_de_convivencia\"], \"unit\": null, \"applicability\": \"with the application form (Anexo I); submitted either in person at Registro General or via sede electrónica; original documents for comparison if copy submitted\", \"jurisdiction\": \"ES-VC\", \"effective_from\": \"2026-11-17\", \"effective_to\": null, \"exceptions\": []}",
+  "parse_ok": true,
+  "pred": {
+    "is_requirement": true,
+    "negative_reason": null,
+    "epistemic_status": "known",
+    "type": "document",
+    "subject": "submitted_documents",
+    "comparator": "contains",
+    "value": [
+      "dni_copy_or_original_for_comparison",
+      "libro_de_familia_copy",
+      "certificado_de_convivencia"
+    ],
+    "unit": null,
+    "applicability": "with the application form (Anexo I); submitted either in person at Registro General or via sede electrónica; original documents for comparison if copy submitted",
+    "jurisdiction": "ES-VC",
+    "effective_from": "2026-11-17",
+    "effective_to": null,
+    "exceptions": []
+  },
+  "gold": {
+    "requirement_id": "942439-12",
+    "is_requirement": true,
+    "negative_reason": null,
+    "epistemic_status": "known",
+    "task": "T1",
+    "type": "date",
+    "subject": "application_window",
+    "comparator": "between",
+    "value": null,
+    "unit": null,
+    "computation": {
+      "anchor": "day_after_publication_of_BDNS_extract_in_BOP",
+      "offset": "15 business days",
+      "note": "start = day after publication; duration = 15 días hábiles; late applications not admitted"
+    },
+    "applicability": "applications outside the window are not admitted; both endpoints to be resolved once the BOP publication date is known",
+    "jurisdiction": "ES-CN",
+    "effective_from": null,
+    "effective_to": null,
+    "exceptions": [],
+    "evidence": {
+      "document_id": "942439",
+      "section": "p10 (orig), §6.1",
+      "quote": "El plazo de presentación de solicitudes será de quince días hábiles, que comenzará  \nel día siguiente a la publicación del extracto de la convocatoria de la Base de \nDatos  Nacional  de  Subvenciones  en  el  Boletín  Oficial  de  la  Provincia.  Las  \nsolicitudes presentadas fuera de plazo, no será admitidas.",
+      "span_start": 31089,
+      "span_end": 31400
+    },
+    "notes": "Relative deadline, same shape as 941264-01 and 941269-02. value=null because anchor date (BOP publication) is not in this document; epistemic_status=known because the rule is clear. Populate computation with the resolved dates once you have the BOP publication date from the manifest/BDNS record."
+  },
+  "scores": {
+    "type": false,
+    "subject": false,
+    "comparator": false,
+    "is_requirement": true,
+    "epistemic_status": true,
+    "value_loose": false
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "requirement_id": "942439-05",
+  "query": "household.no other dwelling no member of the family unit may own another dwelling",
+  "retrieved": [
+    {
+      "chunk_id": "942439-017",
+      "score": 0.6287,
+      "span_start": 22156,
+      "span_end": 22563
+    }
+  ],
+  "passage": "a) Deberán ser propietarios, copropietarios o usufructuarios de la vivienda en la  \nque se van a realizar las obras de rehabilitación, por lo que parte de la ayuda podrá  \ndestinarse  a regularizar  estas situaciones;  y debe constituir  la  residencia  habitual  y  \npermanente del destinatario de la ayuda.\nb) Ninguno  de  los  miembros  de  la  unidad  familiar  podrá  ser  titular  de  otra \nvivienda.\n",
+  "input_tokens": 1025,
+  "generated_tokens": 169,
+  "elapsed_seconds": 8.44549822807312,
+  "raw_output": "{\"is_requirement\": true, \"negative_reason\": null, \"epistemic_status\": \"known\", \"type\": \"membership\", \"subject\": \"beneficiary.must_be_residence_owner_or_usufructor_and_his_home; beneficiary.must_not_be_titular_of_another_housing\", \"comparator\": \"and\", \"value\": [\"owner_or_usufructor_and_his_home\", \"not_titular_of_another_housing\"], \"unit\": null, \"applicability\": \"part of the aid can be used to regularize these situations; beneficiary must be the actual inhabitant (not a tenant, etc.)\", \"jurisdiction\": \"ES\", \"effective_from\": \"2026-11-03\", \"effective_to\": null, \"exceptions\": []}",
+  "parse_ok": true,
+  "pred": {
+    "is_requirement": true,
+    "negative_reason": null,
+    "epistemic_status": "known",
+    "type": "membership",
+    "subject": "beneficiary.must_be_residence_owner_or_usufructor_and_his_home; beneficiary.must_not_be_titular_of_another_housing",
+    "comparator": "and",
+    "value": [
+      "owner_or_usufructor_and_his_home",
+      "not_titular_of_another_housing"
+    ],
+    "unit": null,
+    "applicability": "part of the aid can be used to regularize these situations; beneficiary must be the actual inhabitant (not a tenant, etc.)",
+    "jurisdiction": "ES",
+    "effective_from": "2026-11-03",
+    "effective_to": null,
+    "exceptions": []
+  },
+  "gold": {
+    "requirement_id": "942439-05",
+    "is_requirement": true,
+    "negative_reason": null,
+    "epistemic_status": "known",
+    "task": "T1",
+    "type": "boolean",
+    "subject": "household.no_other_dwelling",
+    "comparator": null,
+    "value": true,
+    "unit": null,
+    "applicability": "no member of the family unit may own another dwelling",
+    "jurisdiction": "ES-CN",
+    "effective_from": null,
+    "effective_to": null,
+    "exceptions": [],
+    "evidence": {
+      "document_id": "942439",
+      "section": "p8 (orig), §4.1.1.b",
+      "quote": "Ninguno  de  los  miembros  de  la  unidad  familiar  podrá  ser  titular  de  otra \nvivienda.",
+      "span_start": 22468,
+      "span_end": 22562
+    },
+    "notes": "Clean applicant-checkable condition. Requires a `household_members` list in the synthetic profile, each with a `dwelling_title` attribute."
+  },
+  "scores": {
+    "type": false,
+    "subject": false,
+    "comparator": false,
+    "is_requirement": true,
+    "epistemic_status": true,
+    "value_loose": false
+  }
+}

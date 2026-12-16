@@ -1,0 +1,69 @@
+{
+  "requirement_id": "942439-04",
+  "query": "applicant.property title or usufruct applicant must be owner, co-owner or usufructuary of the dwelling where works will be done; part of the aid may go to regularising the title; property must be habitual and permanent residence of the beneficiary",
+  "retrieved": [
+    {
+      "chunk_id": "942439-017",
+      "score": 0.6059,
+      "span_start": 22156,
+      "span_end": 22563
+    }
+  ],
+  "passage": "a) Deberán ser propietarios, copropietarios o usufructuarios de la vivienda en la  \nque se van a realizar las obras de rehabilitación, por lo que parte de la ayuda podrá  \ndestinarse  a regularizar  estas situaciones;  y debe constituir  la  residencia  habitual  y  \npermanente del destinatario de la ayuda.\nb) Ninguno  de  los  miembros  de  la  unidad  familiar  podrá  ser  titular  de  otra \nvivienda.\n",
+  "input_tokens": 1025,
+  "generated_tokens": 169,
+  "elapsed_seconds": 8.420201539993286,
+  "raw_output": "{\"is_requirement\": true, \"negative_reason\": null, \"epistemic_status\": \"known\", \"type\": \"membership\", \"subject\": \"beneficiary.must_be_residence_owner_or_usufructor_and_his_home; beneficiary.must_not_be_titular_of_another_housing\", \"comparator\": \"and\", \"value\": [\"owner_or_usufructor_and_his_home\", \"not_titular_of_another_housing\"], \"unit\": null, \"applicability\": \"part of the aid can be used to regularize these situations; beneficiary must be the actual inhabitant (not a tenant, etc.)\", \"jurisdiction\": \"ES\", \"effective_from\": \"2026-11-03\", \"effective_to\": null, \"exceptions\": []}",
+  "parse_ok": true,
+  "pred": {
+    "is_requirement": true,
+    "negative_reason": null,
+    "epistemic_status": "known",
+    "type": "membership",
+    "subject": "beneficiary.must_be_residence_owner_or_usufructor_and_his_home; beneficiary.must_not_be_titular_of_another_housing",
+    "comparator": "and",
+    "value": [
+      "owner_or_usufructor_and_his_home",
+      "not_titular_of_another_housing"
+    ],
+    "unit": null,
+    "applicability": "part of the aid can be used to regularize these situations; beneficiary must be the actual inhabitant (not a tenant, etc.)",
+    "jurisdiction": "ES",
+    "effective_from": "2026-11-03",
+    "effective_to": null,
+    "exceptions": []
+  },
+  "gold": {
+    "requirement_id": "942439-04",
+    "is_requirement": true,
+    "negative_reason": null,
+    "epistemic_status": "known",
+    "task": "T1",
+    "type": "boolean",
+    "subject": "applicant.property_title_or_usufruct",
+    "comparator": null,
+    "value": true,
+    "unit": null,
+    "applicability": "applicant must be owner, co-owner or usufructuary of the dwelling where works will be done; part of the aid may go to regularising the title; property must be habitual and permanent residence of the beneficiary",
+    "jurisdiction": "ES-CN",
+    "effective_from": null,
+    "effective_to": null,
+    "exceptions": [],
+    "evidence": {
+      "document_id": "942439",
+      "section": "p8 (orig), §4.1.1.a",
+      "quote": "Deberán ser propietarios, copropietarios o usufructuarios de la vivienda en la  \nque se van a realizar las obras de rehabilitación, por lo que parte de la ayuda podrá  \ndestinarse  a regularizar  estas situaciones;  y debe constituir  la  residencia  habitual  y  \npermanente del destinatario de la ayuda.",
+      "span_start": 22159,
+      "span_end": 22464
+    },
+    "notes": "Two conditions bundled: title/usufruct AND habitual residence. §4.3.a restates the habitual-residence condition for the dwelling. If you want atomicity, split; otherwise this records the title condition and 942439-05 covers the residence aspect separately from the dwelling side."
+  },
+  "scores": {
+    "type": false,
+    "subject": false,
+    "comparator": false,
+    "is_requirement": true,
+    "epistemic_status": true,
+    "value_loose": false
+  }
+}
