@@ -1,0 +1,294 @@
+[
+  {
+    "requirement_id": "941264-01",
+    "is_requirement": true,
+    "negative_reason": null,
+    "epistemic_status": "ambiguous",
+    "type": "date",
+    "subject": "justification_submission_deadline",
+    "comparator": "<=",
+    "value": null,
+    "unit": null,
+    "computation": {
+      "anchor": "entry_into_force",
+      "offset": "10 business days"
+    },
+    "applicability": "max 10 business days from entry into force of the resolution; entry into force = day after DOGV publication (DOGV 10.11.2026 → 2026-11-11), so deadline ≈ 2026-11-25 (business-day count to be computed)",
+    "jurisdiction": "ES-VC",
+    "effective_from": "2026-11-11",
+    "effective_to": null,
+    "exceptions": [],
+    "evidence": {
+      "document_id": "941264",
+      "section": "page 3",
+      "quote": "El plazo de presentación de la documentación justificativa será de un máximo de diez días hábiles a partir de la\nentrada en vigor de esta resolución.",
+      "span_start": 10415,
+      "span_end": 10564
+    },
+    "profile_attr": "justification_submission_deadline"
+  },
+  {
+    "requirement_id": "941264-02",
+    "is_requirement": true,
+    "negative_reason": null,
+    "epistemic_status": "known",
+    "type": "document",
+    "subject": "submitted_documents",
+    "comparator": "contains",
+    "value": [
+      "certificado_interventor_salarios_brutos_personal_docente"
+    ],
+    "unit": null,
+    "applicability": "justification documentation, §Cuarto.1.a",
+    "jurisdiction": "ES-VC",
+    "effective_from": "2026-11-11",
+    "effective_to": null,
+    "exceptions": [],
+    "evidence": {
+      "document_id": "941264",
+      "section": "page 2",
+      "quote": "Certificado del interventor de la corporación referentes a los salarios brutos devengados por el personal docente\nde los centros en el periodo subvencionable.",
+      "span_start": 9059,
+      "span_end": 9217
+    },
+    "profile_attr": "submitted_documents"
+  },
+  {
+    "requirement_id": "941264-03",
+    "is_requirement": true,
+    "negative_reason": null,
+    "epistemic_status": "known",
+    "type": "document",
+    "subject": "submitted_documents",
+    "comparator": "contains",
+    "value": [
+      "tablas_mensuales_y_tabla_anual_anexos_I_II"
+    ],
+    "unit": null,
+    "applicability": "justification documentation, §Cuarto.1.f; downloadable at ceice.gva.es URL",
+    "jurisdiction": "ES-VC",
+    "effective_from": "2026-11-11",
+    "effective_to": null,
+    "exceptions": [],
+    "evidence": {
+      "document_id": "941264",
+      "section": "page 3",
+      "quote": "Tablas mensuales y tabla anual que aparecen en el anexo I y II de la presente resolución y que se podrá descargar\nen: https://ceice.gva.es/es/web/ensenanzas-regimen-especial/cac/base-reguladora-convocatoria-any-actual-pla-control",
+      "span_start": 9798,
+      "span_end": 10027
+    },
+    "profile_attr": "submitted_documents"
+  },
+  {
+    "requirement_id": "941264-04",
+    "is_requirement": true,
+    "negative_reason": null,
+    "epistemic_status": "known",
+    "type": "boolean",
+    "subject": "reintegro_obligation_on_art37_breach",
+    "comparator": null,
+    "value": true,
+    "unit": null,
+    "applicability": "on breach per art. 37 Ley general de subvenciones; reimbursement of all or part of amount received plus default interest",
+    "jurisdiction": "ES-VC",
+    "effective_from": "2026-11-11",
+    "effective_to": null,
+    "exceptions": [],
+    "evidence": {
+      "document_id": "941264",
+      "section": "page 3",
+      "quote": "En los casos previstos en el artículo 37 de la Ley general de subvenciones, la entidad beneficiaria deberá\nreintegrar la totalidad o una parte de la cantidad percibida más los correspondientes intereses de demora.",
+      "span_start": 12803,
+      "span_end": 13016
+    },
+    "profile_attr": "reintegro_obligation_on_art37_breach"
+  },
+  {
+    "requirement_id": "941264-05",
+    "is_requirement": true,
+    "negative_reason": null,
+    "epistemic_status": "known",
+    "type": "boolean",
+    "subject": "payment_precondition_tax_social_security_current",
+    "comparator": null,
+    "value": true,
+    "unit": null,
+    "applicability": "precondition for payment of the subsidy per §Quinto.2 / art. 171.1 LGH",
+    "jurisdiction": "ES-VC",
+    "effective_from": "2026-11-11",
+    "effective_to": null,
+    "exceptions": [],
+    "evidence": {
+      "document_id": "941264",
+      "section": "page 3",
+      "quote": "no podrá realizarse el pago de la subvención en tanto la entidad beneficiaria no se halle al corriente\nen el cumplimiento de sus obligaciones tributarias y frente a la Seguridad Social",
+      "span_start": 11543,
+      "span_end": 11727
+    },
+    "profile_attr": "payment_precondition_tax_social_security_current"
+  },
+  {
+    "requirement_id": "941264-06",
+    "is_requirement": true,
+    "negative_reason": null,
+    "epistemic_status": "known",
+    "type": "boolean",
+    "subject": "payment_precondition_accounts_filed_sindicatura",
+    "comparator": null,
+    "value": true,
+    "unit": null,
+    "applicability": "precondition for payment of the subsidy per §Quinto.2 / art. 171.1 LGH",
+    "jurisdiction": "ES-VC",
+    "effective_from": "2026-11-11",
+    "effective_to": null,
+    "exceptions": [],
+    "evidence": {
+      "document_id": "941264",
+      "section": "page 3",
+      "quote": "no haya cumplido la obligación de\nrendición de las cuentas anuales ante la Sindicatura de Comptes conforme a la normativa aplicable",
+      "span_start": 11729,
+      "span_end": 11860
+    },
+    "profile_attr": "payment_precondition_accounts_filed_sindicatura"
+  },
+  {
+    "requirement_id": "941264-07",
+    "is_requirement": true,
+    "negative_reason": null,
+    "epistemic_status": "known",
+    "type": "boolean",
+    "subject": "payment_precondition_not_reintegro_debtor",
+    "comparator": null,
+    "value": true,
+    "unit": null,
+    "applicability": "precondition for payment of the subsidy per §Quinto.2 / art. 171.1 LGH",
+    "jurisdiction": "ES-VC",
+    "effective_from": "2026-11-11",
+    "effective_to": null,
+    "exceptions": [],
+    "evidence": {
+      "document_id": "941264",
+      "section": "page 3",
+      "quote": "tenga la condición de\nsujeto deudor mediante la resolución de procedencia de reintegro",
+      "span_start": 11864,
+      "span_end": 11950
+    },
+    "profile_attr": "payment_precondition_not_reintegro_debtor"
+  },
+  {
+    "requirement_id": "941264-08",
+    "is_requirement": true,
+    "negative_reason": null,
+    "epistemic_status": "known",
+    "type": "numeric",
+    "subject": "total_aid_cap_vs_activity_cost",
+    "comparator": "<=",
+    "value": null,
+    "unit": "EUR",
+    "constraint": {
+      "lhs": "sum_of_aid",
+      "op": "<=",
+      "rhs": "activity_cost"
+    },
+    "applicability": "cumulative: sum of this subsidy plus any other subsidies, aid, income or resources for the same purpose, from any public or private entity, national, EU or international",
+    "jurisdiction": "ES-VC",
+    "effective_from": "2026-11-11",
+    "effective_to": null,
+    "exceptions": [],
+    "evidence": {
+      "document_id": "941264",
+      "section": "page 3",
+      "quote": "esta subvención será compatible con otras\nsubvenciones, ayudas, ingresos o recursos para la misma finalidad, procedentes de cualquier administración o ente público\no privado, nacional, de la Unión Europea o de organismos internacionales, siempre que la suma de estas no supere el coste\nde la actividad subvencionada.",
+      "span_start": 13849,
+      "span_end": 14165
+    },
+    "profile_attr": "total_aid_cap_vs_activity_cost"
+  },
+  {
+    "requirement_id": "941264-09",
+    "is_requirement": true,
+    "negative_reason": null,
+    "epistemic_status": "known",
+    "type": "boolean",
+    "subject": "electronic_relation_obligation",
+    "comparator": null,
+    "value": true,
+    "unit": null,
+    "applicability": "beneficiary is a legal person / public administration and must relate electronically with the Administration per §Cuarto.5 and Ley 39/2015",
+    "jurisdiction": "ES-VC",
+    "effective_from": "2026-11-11",
+    "effective_to": null,
+    "exceptions": [],
+    "evidence": {
+      "document_id": "941264",
+      "section": "page 3",
+      "quote": "Las entidades beneficiarias, en su condición de personas jurídicas y administraciones públicas, están obligadas a\nrelacionarse electrónicamente con la Administración.",
+      "span_start": 10852,
+      "span_end": 11018
+    },
+    "profile_attr": "electronic_relation_obligation"
+  },
+  {
+    "requirement_id": "941264-10",
+    "is_requirement": true,
+    "negative_reason": null,
+    "epistemic_status": "known",
+    "type": "membership",
+    "subject": "beneficiary_type",
+    "comparator": "in",
+    "value": [
+      "ayuntamiento",
+      "persona_juridica",
+      "administracion_publica"
+    ],
+    "unit": null,
+    "applicability": "direct concession under art. 168.1.A LGH; beneficiary is the Ayuntamiento de Benicarló (a public administration)",
+    "jurisdiction": "ES-VC",
+    "effective_from": "2026-11-11",
+    "effective_to": null,
+    "exceptions": [],
+    "evidence": {
+      "document_id": "941264",
+      "section": "page 1",
+      "quote": "conceder una subvención al Ayuntamiento de Benicarló por un importe máximo de ochocientos once mil setecientos\nsetenta euros (811.770,00 €)",
+      "span_start": 5391,
+      "span_end": 5530
+    },
+    "profile_attr": "beneficiary_type"
+  },
+  {
+    "requirement_id": "941264-11",
+    "is_requirement": true,
+    "negative_reason": null,
+    "epistemic_status": "known",
+    "type": "membership",
+    "subject": "eligible_expenditure_excluded_payroll_concepts",
+    "comparator": "not_in",
+    "value": [
+      "locomoción",
+      "dietas",
+      "aportaciones a planes de pensiones",
+      "ayudas médico-sanitarias",
+      "ayuda sanitaria",
+      "productividad",
+      "productividad por objetivos",
+      "ayuda estudios",
+      "beneficios sociales"
+    ],
+    "catch_all": "otros conceptos de carácter compensatorio",
+    "unit": null,
+    "applicability": "for personal docente",
+    "jurisdiction": "ES-VC",
+    "effective_from": "2026-11-11",
+    "effective_to": null,
+    "exceptions": [],
+    "evidence": {
+      "document_id": "941264",
+      "section": "page 2",
+      "quote": "Tampoco tendrán la consideración de gastos subvencionables los importes incluidos en las nóminas del personal\ndocente correspondientes a locomoción, dietas, aportaciones a planes de pensiones, ayudas médico-sanitarias, ayuda\nsanitaria, productividad o productividad por objetivos, ayuda estudios, beneficios sociales u otros conceptos de carácter\ncompensatorio",
+      "span_start": 8390,
+      "span_end": 8750
+    },
+    "profile_attr": "eligible_expenditure_excluded_payroll_concepts"
+  }
+]

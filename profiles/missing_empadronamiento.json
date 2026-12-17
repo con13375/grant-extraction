@@ -1,0 +1,9 @@
+{
+  "property_title_or_usufruct": true,
+  "no_other_dwelling": true,
+  "insufficient_economic_resources": true,
+  "technical_need_and_suitability_assessed": true,
+  "per_capita_monthly_income_threshold": 250.0,
+  "tax_and_ss_current_and_no_debt_with_ayuntamiento": true,
+  "not_prior_beneficiary_of_same_programme": true
+}

@@ -1,0 +1,170 @@
+[
+  {
+    "profile": "complete",
+    "per_rule": [
+      {
+        "requirement_id": "942439-01",
+        "subject": "call.total_budget",
+        "type": "numeric",
+        "outcome": "not_a_condition"
+      },
+      {
+        "requirement_id": "942439-02",
+        "subject": "aid.amount_max_per_beneficiary",
+        "type": "numeric",
+        "outcome": "not_a_condition"
+      },
+      {
+        "requirement_id": "942439-03",
+        "subject": "aid.amount_exceptional_max",
+        "type": "numeric",
+        "outcome": "not_a_condition"
+      },
+      {
+        "requirement_id": "942439-04",
+        "subject": "applicant.property_title_or_usufruct",
+        "type": "boolean",
+        "outcome": "satisfied"
+      },
+      {
+        "requirement_id": "942439-05",
+        "subject": "household.no_other_dwelling",
+        "type": "boolean",
+        "outcome": "satisfied"
+      },
+      {
+        "requirement_id": "942439-06",
+        "subject": "applicant.insufficient_economic_resources",
+        "type": "boolean",
+        "outcome": "satisfied"
+      },
+      {
+        "requirement_id": "942439-07",
+        "subject": "applicant.technical_need_and_suitability_assessed",
+        "type": "boolean",
+        "outcome": "satisfied"
+      },
+      {
+        "requirement_id": "942439-08",
+        "subject": "applicant.per_capita_monthly_income_threshold",
+        "type": "numeric",
+        "outcome": "cannot_determine"
+      },
+      {
+        "requirement_id": "942439-09",
+        "subject": "applicant.empadronamiento_months_before_publication",
+        "type": "numeric",
+        "outcome": "satisfied"
+      },
+      {
+        "requirement_id": "942439-10",
+        "subject": "applicant.tax_and_ss_current_and_no_debt_with_ayuntamiento",
+        "type": "boolean",
+        "outcome": "satisfied"
+      },
+      {
+        "requirement_id": "942439-11",
+        "subject": "applicant.not_prior_beneficiary_of_same_programme",
+        "type": "boolean",
+        "outcome": "satisfied"
+      },
+      {
+        "requirement_id": "942439-12",
+        "subject": "application_window",
+        "type": "date",
+        "outcome": "not_a_condition"
+      },
+      {
+        "requirement_id": "942439-13",
+        "subject": "submitted_documents",
+        "type": "document",
+        "outcome": "not_a_condition"
+      }
+    ],
+    "overall": "needs_info"
+  },
+  {
+    "profile": "missing_empadronamiento",
+    "per_rule": [
+      {
+        "requirement_id": "942439-01",
+        "subject": "call.total_budget",
+        "type": "numeric",
+        "outcome": "not_a_condition"
+      },
+      {
+        "requirement_id": "942439-02",
+        "subject": "aid.amount_max_per_beneficiary",
+        "type": "numeric",
+        "outcome": "not_a_condition"
+      },
+      {
+        "requirement_id": "942439-03",
+        "subject": "aid.amount_exceptional_max",
+        "type": "numeric",
+        "outcome": "not_a_condition"
+      },
+      {
+        "requirement_id": "942439-04",
+        "subject": "applicant.property_title_or_usufruct",
+        "type": "boolean",
+        "outcome": "satisfied"
+      },
+      {
+        "requirement_id": "942439-05",
+        "subject": "household.no_other_dwelling",
+        "type": "boolean",
+        "outcome": "satisfied"
+      },
+      {
+        "requirement_id": "942439-06",
+        "subject": "applicant.insufficient_economic_resources",
+        "type": "boolean",
+        "outcome": "satisfied"
+      },
+      {
+        "requirement_id": "942439-07",
+        "subject": "applicant.technical_need_and_suitability_assessed",
+        "type": "boolean",
+        "outcome": "satisfied"
+      },
+      {
+        "requirement_id": "942439-08",
+        "subject": "applicant.per_capita_monthly_income_threshold",
+        "type": "numeric",
+        "outcome": "cannot_determine"
+      },
+      {
+        "requirement_id": "942439-09",
+        "subject": "applicant.empadronamiento_months_before_publication",
+        "type": "numeric",
+        "outcome": "cannot_determine"
+      },
+      {
+        "requirement_id": "942439-10",
+        "subject": "applicant.tax_and_ss_current_and_no_debt_with_ayuntamiento",
+        "type": "boolean",
+        "outcome": "satisfied"
+      },
+      {
+        "requirement_id": "942439-11",
+        "subject": "applicant.not_prior_beneficiary_of_same_programme",
+        "type": "boolean",
+        "outcome": "satisfied"
+      },
+      {
+        "requirement_id": "942439-12",
+        "subject": "application_window",
+        "type": "date",
+        "outcome": "not_a_condition"
+      },
+      {
+        "requirement_id": "942439-13",
+        "subject": "submitted_documents",
+        "type": "document",
+        "outcome": "not_a_condition"
+      }
+    ],
+    "overall": "needs_info"
+  }
+]

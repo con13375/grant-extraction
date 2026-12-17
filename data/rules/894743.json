@@ -1,0 +1,272 @@
+[
+  {
+    "requirement_id": "894743-01",
+    "is_requirement": true,
+    "negative_reason": null,
+    "epistemic_status": "known",
+    "type": "membership",
+    "subject": "applicant.study_level",
+    "comparator": "in",
+    "value": [
+      "postobligatorias_no_universitarias",
+      "ensenanzas_artisticas_superiores",
+      "ensenanzas_universitarias"
+    ],
+    "unit": null,
+    "applicability": "course 2026-2027; studies listed in Art. 3.1 (bachillerato, FP, artísticas profesionales, deportivas, religiosos superiores, idiomas, acceso, básico) and Art. 3.2 (artísticas superiores, grado/máster, acceso mayores 25, complementos); doctoral/especialización/títulos propios excluded",
+    "jurisdiction": "ES",
+    "effective_from": null,
+    "effective_to": null,
+    "exceptions": [
+      "doctorado",
+      "estudios_de_especializacion",
+      "titulos_propios_universidades"
+    ],
+    "evidence": {
+      "document_id": "894743",
+      "section": "page 2, Art. 1.1 + Art. 3",
+      "quote": "Se convocan por la presente Resolución becas para estudiantes que en el curso académico \n2026-2027, cursen enseñanzas postobligatorias con validez en todo el territorio nacional.",
+      "span_start": 4145,
+      "span_end": 4323
+    },
+    "profile_attr": "study_level"
+  },
+  {
+    "requirement_id": "894743-02",
+    "is_requirement": true,
+    "negative_reason": null,
+    "epistemic_status": "known",
+    "type": "boolean",
+    "subject": "beneficiary.must_comply_rd1721_and_rd179_basic_requirements",
+    "comparator": null,
+    "value": true,
+    "unit": null,
+    "applicability": "cumulative with this call's own requirements; RD 1721/2007 and RD 179/2026 thresholds/amounts",
+    "jurisdiction": "ES",
+    "effective_from": null,
+    "effective_to": null,
+    "exceptions": [],
+    "evidence": {
+      "document_id": "894743",
+      "section": "page 2, Art. 1.2",
+      "quote": "Para ser beneficiario de las becas que se convocan por esta Resolución será preciso cumplir \nlos requisitos básicos establecidos en el Real Decreto 1721/2007, de 21 de diciembre, por el que \nse establece el régimen de las becas y ayudas al estudio personalizadas , así como en el Real \nDecreto 179/2026, de 11 de marzo,  por el que se establecen los umbrales de renta y patrimonio \nfamiliar y las cuantías de las becas y ayudas al estudio del Ministerio de Educación , Formación \nProfesional y Deportes para el curso 2026-2027 y se modifica el Real Decreto 1721/2007, de 21 \nde diciembre, y en esta convocatoria.",
+      "span_start": 4329,
+      "span_end": 4941
+    },
+    "profile_attr": "must_comply_rd1721_and_rd179_basic_requirements"
+  },
+  {
+    "requirement_id": "894743-03",
+    "is_requirement": true,
+    "negative_reason": null,
+    "epistemic_status": "known",
+    "type": "numeric",
+    "subject": "beca_matricula_coverage",
+    "comparator": "<=",
+    "value": null,
+    "unit": "EUR",
+    "constraint": {
+      "lhs": "compensated_amount",
+      "op": "<=",
+      "rhs": "coste_beca_matricula_curso_2026_2027"
+    },
+    "applicability": "only first-time enrolment credits in 2026-2027; excludes second and subsequent enrolments; excludes credits exceeding the minimum needed for the degree",
+    "jurisdiction": "ES",
+    "effective_from": null,
+    "effective_to": null,
+    "exceptions": [
+      "segunda_y_posteriores_matriculas",
+      "creditos_que_excedan_el_minimo_para_la_titulacion"
+    ],
+    "evidence": {
+      "document_id": "894743",
+      "section": "page 5, Art. 5.2",
+      "quote": "La cuantía de la beca de matrícula cubrirá el importe de los créditos de que se haya \nmatriculado el estudiante por primera vez en el curso 2026-2027, con exclusión de los que se \nformalicen para segunda y posteriores matrículas.",
+      "span_start": 13906,
+      "span_end": 14135
+    },
+    "profile_attr": "beca_matricula_coverage"
+  },
+  {
+    "requirement_id": "894743-04",
+    "is_requirement": true,
+    "negative_reason": null,
+    "epistemic_status": "known",
+    "type": "membership",
+    "subject": "beca_renta_fija.eligible_study_programmes",
+    "comparator": "in",
+    "value": [
+      "art3.1.a_e",
+      "art3.2.a_b"
+    ],
+    "unit": null,
+    "applicability": "presencial + matrícula completa, or semipresencial + matrícula completa; plus Art.23.2.a ¶2 and Art.28.2.a ¶2 students",
+    "jurisdiction": "ES",
+    "effective_from": null,
+    "effective_to": null,
+    "exceptions": [],
+    "evidence": {
+      "document_id": "894743",
+      "section": "page 5, Art. 6.1",
+      "quote": "Podrán ser beneficiarios de la cuantía fija ligada a la renta del solicitante quienes cursen en \nrégimen presencial y de matrícula completa o en régimen semipresencial y de matrícula completa \nlos estudios enumerados en las letras a) a e) del artículo 3.1 y en las letras a) y b) del artículo 3.2 \nde esta Resolución.",
+      "span_start": 16811,
+      "span_end": 17128
+    },
+    "profile_attr": "eligible_study_programmes"
+  },
+  {
+    "requirement_id": "894743-05",
+    "is_requirement": true,
+    "negative_reason": null,
+    "epistemic_status": "known",
+    "type": "boolean",
+    "subject": "cuantia_residencia.requires_actual_housing_expense",
+    "comparator": null,
+    "value": true,
+    "unit": null,
+    "applicability": "rent or lodging in pensión/residencia de estudiantes/similar; not merely 'living away from home'",
+    "jurisdiction": "ES",
+    "effective_from": null,
+    "effective_to": null,
+    "exceptions": [],
+    "evidence": {
+      "document_id": "894743",
+      "section": "page 6, Art. 7.2 ¶3",
+      "quote": "Procederá el pago de la cuantía fija ligada a la residencia exclusivamente cuando se acrediten \ngastos por razón de alquiler de vivienda o de hospedaje en pensión, residencia de estudiantes o \nestablecimiento similar.",
+      "span_start": 18921,
+      "span_end": 19138
+    },
+    "profile_attr": "requires_actual_housing_expense"
+  },
+  {
+    "requirement_id": "894743-06",
+    "is_requirement": true,
+    "negative_reason": null,
+    "epistemic_status": "known",
+    "type": "numeric",
+    "subject": "cuantia_excelencia.min_grade_average",
+    "comparator": ">=",
+    "value": 8.0,
+    "unit": "points",
+    "applicability": "computed over specified prior studies depending on level and course; corrective coefficients 1.17/1.11/1.05 apply for certain areas as per Art.8.2",
+    "jurisdiction": "ES",
+    "effective_from": null,
+    "effective_to": null,
+    "exceptions": [],
+    "evidence": {
+      "document_id": "894743",
+      "section": "page 6, Art. 8.2",
+      "quote": "Para la adjudicación de la cuantía ligada a la excelencia en el rendimiento académico se \nrequerirá que el solicitante acredite haber obtenido una nota media de 8,00 puntos o superior en \nel curso, pruebas de acceso o estudios previos siguientes:",
+      "span_start": 21083,
+      "span_end": 21329
+    },
+    "profile_attr": "min_grade_average"
+  },
+  {
+    "requirement_id": "894743-07",
+    "is_requirement": true,
+    "negative_reason": null,
+    "epistemic_status": "known",
+    "type": "boolean",
+    "subject": "beca_basica.incompatible_with_cuantia_renta",
+    "comparator": null,
+    "value": true,
+    "unit": null,
+    "applicability": "incompatibility — receiving beca básica excludes receiving cuantía fija ligada a la renta and vice versa",
+    "jurisdiction": "ES",
+    "effective_from": null,
+    "effective_to": null,
+    "exceptions": [],
+    "evidence": {
+      "document_id": "894743",
+      "section": "page 8, Art. 9.3",
+      "quote": "La beca básica será incompatible con la cuantía fija ligada a la renta del solicitante.",
+      "span_start": 25071,
+      "span_end": 25158
+    },
+    "profile_attr": "incompatible_with_cuantia_renta"
+  },
+  {
+    "requirement_id": "894743-08",
+    "is_requirement": true,
+    "negative_reason": null,
+    "epistemic_status": "known",
+    "type": "numeric",
+    "subject": "cuantia_variable.rent_threshold",
+    "comparator": "<=",
+    "value": null,
+    "unit": null,
+    "constraint": {
+      "lhs": "renta_familiar",
+      "op": "<=",
+      "rhs": "umbral_2_renta_familiar"
+    },
+    "applicability": "rent must not exceed threshold 2; the actual value of threshold 2 is in RD 179/2026, not this document",
+    "jurisdiction": "ES",
+    "effective_from": null,
+    "effective_to": null,
+    "exceptions": [],
+    "evidence": {
+      "document_id": "894743",
+      "section": "page 9, Art. 10.3",
+      "quote": "Para la concesión de la cuantía variable, la renta del solicitante no podrá superar el umbral \n2 de renta familiar establecido en esta Resolución.",
+      "span_start": 31414,
+      "span_end": 31560
+    },
+    "profile_attr": "rent_threshold"
+  },
+  {
+    "requirement_id": "894743-09",
+    "is_requirement": true,
+    "negative_reason": null,
+    "epistemic_status": "known",
+    "type": "date",
+    "subject": "academic_year",
+    "comparator": "equals",
+    "value": {
+      "from": "2026-09-01",
+      "to": "2027-08-31"
+    },
+    "unit": null,
+    "applicability": "course 2026-2027; academic year start/end dates not stated explicitly — derived from 'curso académico 2026-2027'",
+    "jurisdiction": "ES",
+    "effective_from": null,
+    "effective_to": null,
+    "exceptions": [],
+    "evidence": {
+      "document_id": "894743",
+      "section": "page 1, title + Art. 1.1",
+      "quote": "Se convocan por la presente Resolución becas para estudiantes que en el curso académico \n2026-2027, cursen enseñanzas postobligatorias con validez en todo el territorio nacional.",
+      "span_start": 4145,
+      "span_end": 4323
+    },
+    "profile_attr": "academic_year"
+  },
+  {
+    "requirement_id": "894743-10",
+    "is_requirement": true,
+    "negative_reason": null,
+    "epistemic_status": "known",
+    "type": "membership",
+    "subject": "beneficiary.class",
+    "comparator": "in",
+    "value": [
+      "direct_payment_recipient",
+      "exemption_beneficiary"
+    ],
+    "unit": null,
+    "applicability": "either receiving the amount directly OR obtaining it via exemption from payment of an academic service price",
+    "jurisdiction": "ES",
+    "effective_from": null,
+    "effective_to": null,
+    "exceptions": [],
+    "evidence": {
+      "document_id": "894743",
+      "section": "page 2, Art. 1.3",
+      "quote": "Tendrán la consideración de beneficiarios de las becas a las que se refiere la presente \nconvocatoria, los estudiantes a quienes se les concedan en cualquiera de los siguientes \nsupuestos:  \na)   Que perciban directamente el importe.  \nb)   Que lo obtengan mediante exención del pago de un determinado precio por un servicio \nacadémico.",
+      "span_start": 4947,
+      "span_end": 5283
+    },
+    "profile_attr": "class"
+  }
+]

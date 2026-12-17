@@ -1,0 +1,31 @@
+Profile: complete
+  942439-01      not_a_condition    numeric    call.total_budget
+  942439-02      not_a_condition    numeric    aid.amount_max_per_beneficiary
+  942439-03      not_a_condition    numeric    aid.amount_exceptional_max
+  942439-04      satisfied          boolean    applicant.property_title_or_usufruct
+  942439-05      satisfied          boolean    household.no_other_dwelling
+  942439-06      satisfied          boolean    applicant.insufficient_economic_resources
+  942439-07      satisfied          boolean    applicant.technical_need_and_suitability_assessed
+  942439-08      cannot_determine   numeric    applicant.per_capita_monthly_income_threshold
+  942439-09      satisfied          numeric    applicant.empadronamiento_months_before_publication
+  942439-10      satisfied          boolean    applicant.tax_and_ss_current_and_no_debt_with_ayuntamiento
+  942439-11      satisfied          boolean    applicant.not_prior_beneficiary_of_same_programme
+  942439-12      not_a_condition    date       application_window
+  942439-13      not_a_condition    document   submitted_documents
+  overall: needs_info
+
+Profile: missing_empadronamiento
+  942439-01      not_a_condition    numeric    call.total_budget
+  942439-02      not_a_condition    numeric    aid.amount_max_per_beneficiary
+  942439-03      not_a_condition    numeric    aid.amount_exceptional_max
+  942439-04      satisfied          boolean    applicant.property_title_or_usufruct
+  942439-05      satisfied          boolean    household.no_other_dwelling
+  942439-06      satisfied          boolean    applicant.insufficient_economic_resources
+  942439-07      satisfied          boolean    applicant.technical_need_and_suitability_assessed
+  942439-08      cannot_determine   numeric    applicant.per_capita_monthly_income_threshold
+  942439-09      cannot_determine   numeric    applicant.empadronamiento_months_before_publication
+  942439-10      satisfied          boolean    applicant.tax_and_ss_current_and_no_debt_with_ayuntamiento
+  942439-11      satisfied          boolean    applicant.not_prior_beneficiary_of_same_programme
+  942439-12      not_a_condition    date       application_window
+  942439-13      not_a_condition    document   submitted_documents
+  overall: needs_info
